@@ -1,0 +1,16 @@
+build/
+.lock-waf*
+*.pbw
+.DS_Store
+node_modules/
+capture/
+screenshots/
+store/upload-*/
+store/review/
+store/reddit/post_body.txt
+# concept/ holds the story bible and screenplays (spoilers); only the sprite source is public
+concept/*
+!concept/sprites.js
+DEVELOPMENT.md
+STORE_LISTING.md
+REDDIT_POST.md

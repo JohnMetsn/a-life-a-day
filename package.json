@@ -1,0 +1,44 @@
+{
+  "name": "a-life-a-day",
+  "author": "John Metsn",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "dependencies": {},
+  "pebble": {
+    "displayName": "A Life a Day",
+    "uuid": "a1395104-7157-4f63-aeea-159324cb6e3f",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "capabilities": [
+      "health",
+      "configurable"
+    ],
+    "messageKeys": [
+      "RESET"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "raw",
+          "name": "SPRITES",
+          "file": "data/sprites.bin"
+        },
+        {
+          "type": "raw",
+          "name": "STORIES",
+          "file": "data/stories.bin"
+        }
+      ]
+    },
+    "configPage": "config.html"
+  }
+}
