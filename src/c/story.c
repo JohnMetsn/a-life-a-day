@@ -891,7 +891,32 @@ static int s_cur = -1;
 #define RECENT 12  // the last stories played: a small story waits until a dozen others have had their turn
 static int16_t s_recent[RECENT] = {-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1};
 static int s_rpos;
-static bool recent(int id) { for (int i = 0; i < RECENT; i++) if (s_recent[i] == id) return true; return false; }
+// The ring lives in persistent storage: the system relaunches a watchface after every app and many notifications,
+// and a RAM-only ring forgot what was just shown. Key 4 = 12 story ids + the write position.
+#define KEY_RECENT 4
+static bool s_recent_loaded;
+static void recent_load(void) {
+  if (s_recent_loaded) return;
+  s_recent_loaded = true;
+  int16_t buf[RECENT + 1];
+  if (persist_get_size(KEY_RECENT) == (int)sizeof(buf) && persist_read_data(KEY_RECENT, buf, sizeof(buf)) == (int)sizeof(buf)) {
+    for (int i = 0; i < RECENT; i++) s_recent[i] = buf[i] < STORY_COUNT ? buf[i] : -1;
+    s_rpos = buf[RECENT] >= 0 && buf[RECENT] < RECENT ? buf[RECENT] : 0;
+  }
+}
+static void recent_push(int id) {
+  s_recent[s_rpos] = (int16_t)id; s_rpos = (s_rpos + 1) % RECENT;
+  int16_t buf[RECENT + 1];
+  for (int i = 0; i < RECENT; i++) buf[i] = s_recent[i];
+  buf[RECENT] = (int16_t)s_rpos;
+  persist_write_data(KEY_RECENT, buf, sizeof(buf));
+}
+// how many glances ago a story last played (RECENT or more = not in the ring)
+static int since(int id) {
+  for (int k = 1; k <= RECENT; k++) if (s_recent[(s_rpos - k + RECENT) % RECENT] == id) return k;
+  return RECENT;
+}
+static bool recent(int id) { return since(id) < RECENT; }
 bool story_on(void) { return s_cur >= 0; }
 const char *story_name_cur(void) { return s_cur >= 0 ? "story" : "idle"; }
 
@@ -952,6 +977,7 @@ static int memory_pick(void) {
 }
 
 void story_begin(bool first_today) {
+  recent_load();
   int main_id = -1, small[STORY_COUNT], ns = 0;
   int sel = g_w.after ? 87 + g_w.after : g_w.age;  // 88 the funeral, 89 the sapling
   for (int i = 0; i < STORY_COUNT && g_w.after < 3; i++) {
@@ -975,9 +1001,14 @@ void story_begin(bool first_today) {
   else if (ns > 0) {
     int fresh[STORY_COUNT], nf = 0;
     for (int i = 0; i < ns; i++) if (!recent(small[i])) fresh[nf++] = small[i];
-    s_cur = nf ? fresh[S.v % nf] : small[S.v % ns];
+    if (nf) s_cur = fresh[S.v % nf];
+    else {  // every one played lately: the one seen longest ago, never a repeat of the last glance
+      int best = -1;
+      for (int i = 0; i < ns; i++) if (best < 0 || since(small[i]) > since(best)) best = small[i];
+      s_cur = best;
+    }
   } else s_cur = -1;
-  if (s_cur >= 0) { s_recent[s_rpos] = (int16_t)s_cur; s_rpos = (s_rpos + 1) % RECENT; }
+  if (s_cur >= 0) recent_push(s_cur);
 #ifdef DEV_STORY
   s_cur = DEV_STORY;  // development: always this story
 #endif

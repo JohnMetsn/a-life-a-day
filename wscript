@@ -48,6 +48,8 @@ def build(ctx):
             ctx.env.append_value('DEFINES', 'DEV_REVIEW_START=' + os.environ.get('LIFE_REVIEW_START', '1'))
         if os.environ.get('LIFE_CAPTURE'):  # capture builds: story units per frame, frame index from the clock
             ctx.env.append_value('DEFINES', 'DEV_CAPTURE=' + os.environ['LIFE_CAPTURE'])
+        if os.environ.get('LIFE_AUTO'):  # variety tests: a new glance 2 s after each one ends (watch the logs)
+            ctx.env.append_value('DEFINES', 'DEV_AUTO=1')
         if os.environ.get('LIFE_MIN'):
             ctx.env.append_value('DEFINES', 'DEV_MIN=' + os.environ['LIFE_MIN'])
         ctx.pbl_build(source=ctx.path.ant_glob('src/c/**/*.c'), target=app_elf, bin_type='app')

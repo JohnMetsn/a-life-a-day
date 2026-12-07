@@ -55,6 +55,7 @@ The generated resources and headers are checked in, so `pebble build` alone work
 Development builds:
 
 - `LIFE_AGE=27 pebble build` fixes Leo's age.
+- `LIFE_AUTO=1` starts a new glance 2 s after each one ends, for checking variety in the logs.
 - `LIFE_REEL=1` plays the stories one after another in age order, one per glance.
 - `LIFE_CAPTURE=1` builds the frame-by-frame capture version for `tools/capture.sh`. `tools/make_media.py` turns
   the frames into the store screenshots, banners, icons and the GIF.

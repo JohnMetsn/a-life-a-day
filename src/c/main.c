@@ -89,11 +89,21 @@ static void draw(Layer *layer, GContext *ctx) {
   gfx_end();
 }
 
+static void glance(void);
+#ifdef DEV_AUTO
+static void auto_glance(void *data) { glance(); }
+#endif
 static void frame(void *data) {
   s_timer = NULL;
   if (!s_playing) return;
 #if !defined(DEV_T) && !defined(DEV_CAPTURE)
-  if (now_ms() - s_t0 >= GLANCE_MS) { s_playing = false; story_end(); layer_mark_dirty(s_layer); return; }
+  if (now_ms() - s_t0 >= GLANCE_MS) {
+    s_playing = false; story_end(); layer_mark_dirty(s_layer);
+#ifdef DEV_AUTO
+    app_timer_register(2000, auto_glance, NULL);
+#endif
+    return;
+  }
 #endif
   layer_mark_dirty(s_layer);
   s_timer = app_timer_register(FRAME_MS, frame, NULL);
