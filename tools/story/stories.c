@@ -4330,14 +4330,18 @@ static void st_box(void) {
 // --- 1: bye-bye. Dad comes back to wave. Again.
 static void st_bye_bye(void) {
   place(PL_HOME);
-  p_door(X(84), 0);
-  Box b = person(-1, X(30), S.gy, false, 0);
-  int out = (S.t / 1000) & 1;
-  if (!out) { Box d = person(SPR_DAD_Y, X(70), S.gy, true, 0); g_rect(d.x - 2, d.y + 2 + blink(250) * 4, 3, 9, K); }
-  g_rect(b.x + b.w, b.y + 8 + blink(250) * 3, 3, 7, K);
-  if (S.t > 800) p_word(X(50), S.top + 12, "BYE-BYE!");
+  p_door(X(88), 0);
+  Box b = person(-1, X(20), S.gy, false, 0);
+  static const Key D[] = {{0, 50, 1 | KF_R, 0, 0}, {800, 78, 1 | KF_R, 0, 0}, {1000, 78, KF_L, 0, 0}, {1400, 46, 1 | KF_L, 0, 0}, {1800, 46, KF_L, 0, 0},
+                          {2400, 78, 1 | KF_R, 0, 0}, {2600, 78, KF_L, 0, 0}, {3000, 46, 1 | KF_L, 0, 0}, {3400, 46, KF_L, 0, 0}, {4000, 78, 1 | KF_R, 0, 0}, {6000, 78, KF_R, 0, 0}};
+  Box d = TRACK(SPR_DAD_Y, D);
+  g_rect(d.x - 8, d.y + 40, 14, 11, K); g_rect(d.x - 7, d.y + 41, 12, 9, HX(0x550000)); g_rect(d.x - 3, d.y + 37, 4, 4, K);  // his work bag, in hand
+  if (IN(800, 1300) || IN(2400, 2900) || IN(4000, 4400)) p_word(X(24), S.top + 12, "BYE-BYE!");
+  if (IN(1400, 1800) || IN(3000, 3400)) p_word(X(52), S.top + 12, "BYE-BYE!");
+  if (S.t > 4400) p_bubble(d.x + d.w / 2 + 2, d.y - 2, B_WATCH);
   say(400, 2400, "BYE-BYE,|DAD!");
-  say(2400, TL, "DAD IS|LATE NOW.");
+  say(2400, 4400, "HE COMES|BACK. AGAIN.");
+  say(4400, TL, "DAD IS LATE|FOR WORK.");
 }
 
 // --- 1-2: giddy up, Bim. Bim lies down.
