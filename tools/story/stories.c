@@ -167,6 +167,105 @@ STORY(whistle, 4, 5, SMALL, 0)
 STORY(laces, 4, 5, SMALL, 0)
 STORY(faces, 4, 5, SMALL, 0)
 STORY(wobbly, 5, 6, SMALL, 0)
+STORY(piggy, 6, 8, SMALL, 0)
+STORY(frog, 6, 9, SMALL, 0)
+STORY(marbles, 6, 8, SMALL, 0)
+STORY(walk_bim, 6, 11, SMALL, 0)
+STORY(photo, 6, 8, SMALL, 0)
+STORY(rocket, 6, 7, SMALL, 0)
+STORY(homework, 7, 9, SMALL, 0)
+STORY(handshake, 10, 12, SMALL, 0)
+STORY(swap, 10, 12, SMALL, 0)
+STORY(no_hands, 8, 10, SMALL, 0)
+STORY(boot, 8, 12, SMALL, 0)
+STORY(treehouse, 9, 11, SMALL, 0)
+STORY(torch, 9, 12, SMALL, 0)
+STORY(report, 9, 12, SMALL, 0)
+STORY(detective, 10, 12, SMALL, 0)
+STORY(paper_plane, 10, 12, SMALL, 0)
+STORY(spot, 13, 15, SMALL, 0)
+STORY(taller, 13, 15, SMALL, 0)
+STORY(shave, 15, 17, SMALL, 0)
+STORY(phone_cord, 14, 17, SMALL, 0)
+STORY(fridge_raid, 13, 17, SMALL, 0)
+STORY(letter, 13, 15, SMALL, 0)
+STORY(noon_sleep, 14, 17, SMALL, 0)
+STORY(air_guitar, 14, 16, SMALL, 0)
+STORY(copy, 13, 16, SMALL, 0)
+STORY(kickups, 13, 17, SMALL, 0)
+STORY(paper_round, 15, 17, SMALL, 0)
+STORY(cologne, 15, 17, SMALL, 0)
+STORY(diary, 13, 16, SMALL, 0)
+STORY(water_fight, 13, 17, SMALL, 0)
+STORY(laundry, 18, 22, SMALL, 0)
+STORY(smoke, 18, 23, SMALL, 0)
+STORY(snooze, 19, 24, SMALL, 0)
+STORY(tache, 19, 22, SMALL, 0)
+STORY(mum_soup, 18, 24, SMALL, 0)
+STORY(spring, 21, 26, SMALL, 0)
+STORY(arm_wrestle, 18, 30, SMALL, 0)
+STORY(rent, 18, 23, SMALL, 0)
+STORY(dance_lesson, 24, 26, SMALL, 0)
+STORY(picnic, 24, 28, SMALL, 0)
+STORY(one_umbrella, 24, 27, SMALL, 0)
+STORY(parents, 25, 26, SMALL, 0)
+STORY(moving_in, 27, 28, SMALL, 0)
+STORY(flat_tyre, 19, 28, SMALL, 0)
+STORY(our_song, 24, 28, SMALL, 0)
+STORY(sofa, 21, 30, SMALL, 0)
+STORY(nappy_dad, 29, 31, SMALL, 0)
+STORY(shoulders, 31, 38, SMALL, 0)
+STORY(tooth_fairy, 35, 38, SMALL, 0)
+STORY(school_run, 35, 44, SMALL, 0)
+STORY(let_go, 34, 38, SMALL, 0)
+STORY(drawing, 32, 40, SMALL, 0)
+STORY(tom_dribble, 39, 44, SMALL, 0)
+STORY(ringing, 35, 44, SMALL, 0)
+STORY(sunday_paper, 29, 44, SMALL, 0)
+STORY(swing, 31, 38, SMALL, 0)
+STORY(camping, 34, 42, SMALL, 0)
+STORY(help_maths, 36, 44, SMALL, 0)
+STORY(grandpa_visit, 29, 37, SMALL, 0)
+STORY(jumper, 29, 44, SMALL, 0)
+STORY(anniversary, 30, 44, SMALL, 0)
+STORY(small_print, 45, 60, SMALL, 0)
+STORY(diet, 45, 58, SMALL, 0)
+STORY(kitchen_dance, 45, 64, SMALL, 0)
+STORY(remote, 45, 60, SMALL, 0)
+STORY(jog_snail, 45, 60, SMALL, 0)
+STORY(old_band, 45, 54, SMALL, 0)
+STORY(headphones, 47, 49, SMALL, 0)
+STORY(eva_calls, 49, 60, SMALL, 0)
+STORY(hedge, 45, 60, SMALL, 0)
+STORY(feeder, 48, 62, SMALL, 0)
+STORY(keys_hand, 45, 62, SMALL, 0)
+STORY(then_now, 50, 62, SMALL, 0)
+STORY(five_min, 50, 60, SMALL, 0)
+STORY(magic_coin, 62, 71, SMALL, 0)
+STORY(old_photos, 62, 79, SMALL, 0)
+STORY(watch_lesson, 62, 71, SMALL, 0)
+STORY(paper_nap, 61, 78, SMALL, 0)
+STORY(gadget, 72, 79, SMALL, 0)
+STORY(tea_four, 61, 78, SMALL, 0)
+STORY(fish_kit, 68, 79, SMALL, 0)
+STORY(ladder_care, 63, 75, SMALL, 0)
+STORY(chess, 62, 87, SMALL, 0)
+STORY(pardon, 66, 87, SMALL, 0)
+STORY(long_scarf, 65, 78, SMALL, 0)
+STORY(wave, 62, 87, SMALL, 0)
+STORY(old_sign, 66, 75, SMALL, 0)
+STORY(postcard, 76, 87, SMALL, 0)
+STORY(vera_reads, 81, 87, SMALL, 0)
+STORY(kit_cake, 80, 87, SMALL, 0)
+STORY(big_phone, 78, 87, SMALL, 0)
+STORY(smoke_alarm, 78, 87, SMALL, 0)
+STORY(ada_tea, 76, 78, SMALL, 0)
+STORY(vera_walk, 81, 87, SMALL, 0)
+STORY(tomato, 76, 87, SMALL, 0)
+STORY(big_letters, 76, 87, SMALL, 0)
+STORY(story_again, 80, 87, SMALL, 0)
+STORY(stairs, 76, 87, SMALL, 0)
+STORY(kit_tv, 80, 87, SMALL, 0)
 
 // --- AGE 27, main event: the wedding under the apple tree. Family and friends at both sides, a flower arch,
 // Leo in a suit waits, Ada walks in in her gown, the rings, then everyone cheers.
@@ -2803,4 +2902,1292 @@ static void st_wobbly(void) {
   say(400, 2400, "WOBBLY|TOOTH.");
   say(2400, 4000, "POP!");
   say(4000, TL, "ONE COIN|RICHER.");
+}
+
+// ======================================================================== school years (6-12): a fresh set
+// --- 6-8: shaking the piggy bank. One coin. Rich!
+static void st_piggy(void) {
+  place(PL_HOME);
+  Box b = person(-1, X(36), S.gy, false, 0);
+  int sh = S.t < 2400 ? sn(150, 4) : 0, px = b.x + b.w + 6 + sh, py = b.y + 30;
+  g_disc(px, py, 9, K); g_disc(px, py, 8, HX(0xFF55AA)); g_rect(px + 7, py - 2, 4, 4, K); g_rect(px - 6, py - 10, 4, 4, K); g_rect(px - 2, py - 9, 5, 2, K);
+  if (S.t > 2400) { int u = P(2400, 3000); p_coin(px, lerp(py + 10, S.gy - 4, u)); }
+  Box m = person(SPR_MUM_Y, X(78), S.gy, true, 0);
+  if (S.t < 2400 && blink(300)) p_word(px, S.top + 12, "RATTLE!");
+  if (IN(3000, 4000)) p_word(px, S.top + 12, "CLINK.");
+  if (S.t > 4000) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART);
+  if (S.t > 4400) p_bubble(m.x + m.w / 2 + 2, m.y - 2, B_ASK);
+  say(400, 3000, "SAVINGS.");
+  say(3000, TL, "ONE COIN.|RICH!");
+}
+
+// --- 6-9: a frog in his pocket. It jumps out onto Mum. Mum says no.
+static void st_frog(void) {
+  place(PL_HOME);
+  Box b = person(-1, X(34), S.gy, false, 0);
+  Box m = person(SPR_MUM_Y, X(70), S.gy, true, IN(2600, 3200) ? a_hop(P(2600, 3200), 10) : 0);
+  int u = P(2200, 2700), fx = S.t < 2200 ? b.x + b.w - 8 : S.t < 2700 ? lerp(b.x + b.w - 8, m.x + 18, u) : m.x + 18;
+  int fy = S.t < 2200 ? b.y + 34 : S.t < 2700 ? lerp(b.y + 34, m.y + 4, u) - a_hop(u, 24) : m.y + 4;
+  if (S.t > 900) { g_rect(fx - 6, fy - 3, 12, 7, K); g_rect(fx - 5, fy - 2, 10, 5, HX(0x55AA00)); g_rect(fx - 4, fy - 5, 3, 3, K); g_rect(fx + 1, fy - 5, 3, 3, K); g_px(fx - 3, fy - 4, C_WHITE); g_px(fx + 2, fy - 4, C_WHITE); }
+  if (IN(2200, 3400)) p_word(X(52), S.top + 12, "RIBBIT!");
+  if (S.t > 3000) p_bubble(m.x + m.w / 2 + 2, m.y - 2, B_BANG);
+  say(400, 2200, "A NEW PET.");
+  say(2200, TL, "MUM SAYS|NO.");
+}
+
+// --- 6-8: marbles all over the floor. Dad found one.
+static void st_marbles(void) {
+  place(PL_HOME);
+  person(-1, X(26), S.gy, false, 0);
+  static const Key D[] = {{0, 104, KF_L, 0, 0}, {2000, 104, 1, 0, 0}, {3000, 66, 1, 0, 0}, {3300, 62, KF_L, 0, 14}, {3700, 62, KF_L, 0, 0}, {6000, 62, KF_L, 0, 0}};
+  Box d = TRACK(SPR_DAD_Y, D);
+  for (int k = 0; k < 7; k++) { int mx = X(36) + k * 9 + a_m16(6, P(400, 2000)) * (k & 1); g_disc(mx, S.gy - 3, 3, K); g_disc(mx, S.gy - 3, 2, k % 3 == 0 ? HX(0x5555FF) : k % 3 == 1 ? HX(0xFF5555) : HX(0x55FF55)); }
+  if (IN(3000, 4000)) p_word(X(62), S.top + 12, "WHOA!");
+  if (S.t > 3900) p_bubble(d.x + d.w / 2 + 2, d.y - 2, B_STORM);
+  say(400, 3000, "MARBLES.");
+  say(3000, TL, "DAD FOUND|ONE.");
+}
+
+// --- 6-11: walking Bim. Bim walks Leo.
+static void st_walk_bim(void) {
+  static const Key L[] = {{0, 4, 1, 0, 0}, {2400, 40, 1, 0, 0}, {3000, 70, 1, 0, 0}, {6000, 104, 1, 0, 0}};
+  Box b = TRACK(-1, L);
+  int gx = b.x + b.w / 2 + 34 + (S.t > 2400 ? a_m16(16, P(2400, 3000)) : 0);
+  Box g = person(SPR_BIM, gx, S.gy, false, (S.tr % 300) < 150 ? 2 : 0);
+  g_line(b.x + b.w - 6, b.y + 32, g.x + 10, g.y + 10, HX(0xFF0000));
+  if (IN(2400, 3400)) p_word(gx, S.top + 12, "A CAT!");
+  say(400, 2400, "WALKING|BIM.");
+  say(2400, TL, "BIM WALKS|LEO.");
+}
+
+// --- 6-8: the school photo. Mum combs his hair flat. The hair wins.
+static void st_photo(void) {
+  place(PL_HOME);
+  Box b = person(-1, X(36), S.gy, false, 0);
+  Box m = person(SPR_MUM_Y, X(66), S.gy, true, 0);
+  if (S.t < 2400) { int cx = b.x + b.w / 2 + sn(400, 8); g_rect(cx - 6, b.y - 2, 12, 4, K); g_rect(cx - 5, b.y - 1, 10, 2, HX(0x0055FF)); }
+  if (S.t > 2800) for (int k = 0; k < 4; k++) g_rect(b.x + 12 + k * 5, b.y - 6 - (k & 1) * 3, 2, 7, HX(0x550000));
+  if (IN(2800, 3800)) p_word(b.x + b.w / 2, S.top + 12, "BOING!");
+  if (S.t > 3800) p_bubble(m.x + m.w / 2 + 2, m.y - 2, B_STORM);
+  say(400, 2600, "SCHOOL|PHOTO.");
+  say(2600, TL, "THE HAIR|WON.");
+}
+
+// --- 6-7: a cardboard box. A rocket.
+static void st_rocket(void) {
+  int bx = X(46), up = S.t > 2400;
+  int lift = up ? a_m16(26, E(2400, 3600)) + (S.t > 3600 ? sn(800, 2) : 0) : 0;
+  person(-1, bx, S.gy, false, lift + 4);
+  g_rect(bx - 16, S.gy - 24 - lift, 32, 24, K); g_rect(bx - 15, S.gy - 23 - lift, 30, 22, HX(0xAA5500)); g_rect(bx - 15, S.gy - 23 - lift, 30, 3, HX(0xFFAA55));
+  if (up) for (int k = 0; k < 3; k++) { int fy = S.gy - lift + 2 + k * 4; g_rect(bx - 8 + k * 2, fy, 16 - k * 4, 4, k == 0 ? HX(0xFFFF00) : HX(0xFF5500)); }
+  if (IN(1600, 2400)) p_word(bx, S.top + 12, "3... 2... 1...");
+  if (IN(2400, 3600)) p_word(bx, S.top + 12, "WHOOSH!");
+  say(400, 2400, "A BOX.");
+  say(2400, TL, "A ROCKET.");
+}
+
+// --- 7-9: homework. Bim ate it. Really.
+static void st_homework(void) {
+  place(PL_HOME);
+  p_desk(X(36));
+  Box b = person(-1, X(36), S.gy, false, 0);
+  int u = P(1800, 2600), px = lerp(X(36) + 10, X(70), u), py = lerp(S.gy - 30, S.gy - 10, u) - a_hop(u, 16);
+  Box g = person(SPR_BIM, X(72), S.gy, true, S.t > 2600 && blink(200) ? 2 : 0);
+  if (S.t < 3000) { g_rect(px - 6, py - 4, 12, 8, K); g_rect(px - 5, py - 3, 10, 6, C_WHITE); g_rect(px - 3, py - 1, 6, 1, HX(0x5555FF)); }
+  if (S.t > 2600) for (int k = 0; k < 3; k++) g_rect(g.x + 4 + k * 6, g.y - 4 - ((S.tr / 120 + k) % 3) * 3, 3, 3, C_WHITE);
+  if (IN(2600, 3800)) p_word(X(72), S.top + 12, "CHOMP!");
+  if (S.t > 3800) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART);
+  say(400, 2600, "HOMEWORK.");
+  say(2600, TL, "BIM ATE IT.|REALLY.");
+}
+
+// --- 7-10: the secret handshake with Max. It takes a while.
+static void st_handshake(void) {
+  int s = S.t > 600 && S.t < 4400;
+  Box b = person(-1, X(38), S.gy, false, s ? ((S.tr / 250) % 4 == 1 ? 6 : (S.tr / 250) % 4 == 3 ? 3 : 0) : 0);
+  Box m = person(SPR_MAX_KID, X(62), S.gy, true, s ? ((S.tr / 250) % 4 == 2 ? 6 : (S.tr / 250) % 4 == 0 ? 3 : 0) : 0);
+  if (s) { int k = (S.tr / 250) % 4; p_word(X(50), S.top + 12, k == 0 ? "CLAP!" : k == 1 ? "SNAP!" : k == 2 ? "SLAP!" : "WIGGLE!"); }
+  if (S.t > 4400) { p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART); p_bubble(m.x + m.w / 2 + 2, m.y - 2, B_HEART); }
+  say(400, 2400, "SECRET|HANDSHAKE.");
+  say(2400, TL, "IT TAKES|A WHILE.");
+}
+
+// --- 7-10: lunch swap with Max. Best deal ever.
+static void st_swap(void) {
+  place(PL_SCHOOL);
+  Box b = person(-1, X(36), S.gy, false, 0);
+  Box m = person(SPR_MAX_KID, X(64), S.gy, true, 0);
+  int u = E(1600, 2400);
+  int sx = lerp(b.x + b.w - 4, m.x + 6, u), ax = lerp(m.x + 6, b.x + b.w - 4, u), y = b.y + 32 - a_hop(u, 10);
+  g_rect(sx - 6, y - 4, 12, 7, K); g_rect(sx - 5, y - 3, 10, 2, HX(0xFFAA55)); g_rect(sx - 5, y - 1, 10, 1, HX(0x55AA00)); g_rect(sx - 5, y, 10, 2, HX(0xFFAA55));
+  p_apple(ax, y);
+  if (S.t > 3000) { p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART); p_bubble(m.x + m.w / 2 + 2, m.y - 2, B_HEART); }
+  say(400, 1600, "SWAP?");
+  say(1600, TL, "BEST DEAL|EVER.");
+}
+
+// --- 8-10: look, no hands! Look, no bike.
+static void st_no_hands(void) {
+  int u = P(400, 2600), x = S.t < 2600 ? lerp(X(-10), X(56), u) : X(56);
+  int lift = S.t < 2600 ? 4 : S.t < 3000 ? 4 + a_hop(P(2600, 3000), 16) : 0;
+  int bx = S.t < 2600 ? x : lerp(X(56), X(70), P(2600, 3000));
+  p_bike(bx, S.gy - (S.t > 3000 ? 0 : 0));
+  person(-1, S.t < 3000 ? x + a_m16(10, P(2600, 3000)) : X(52), S.gy, false, lift);
+  if (IN(1000, 2600)) p_word(X(40), S.top + 12, "NO HANDS!");
+  if (IN(2600, 3600)) p_word(X(62), S.top + 12, "CRASH!");
+  if (S.t > 3600) p_bubble(X(52) + 2, S.gy - 62, B_STORM);
+  say(400, 2600, "LOOK, NO|HANDS!");
+  say(2600, TL, "LOOK, NO|BIKE.");
+}
+
+// --- 8-12: fishing with Dad. Leo catches a boot. Leo wins.
+static void st_boot(void) {
+  place(PL_POND);
+  Box b = person(-1, X(26), S.gy, false, 0);
+  Box d = person(SPR_DAD_Y, X(52), S.gy, false, 0);
+  int up = S.t > 2400, tx = b.x + b.w + 34, ty = up ? lerp(b.y + 6, b.y - 10, E(2400, 3000)) : b.y + 6;
+  p_rod(b.x + b.w - 6, b.y + 30, tx, ty);
+  p_rod(d.x + d.w - 6, d.y + 30, d.x + d.w + 30, d.y + 14);
+  if (up) { int by = ty + 18; g_rect(tx - 6, by, 8, 12, K); g_rect(tx - 6, by + 8, 14, 6, K); g_rect(tx - 5, by + 1, 6, 11, HX(0x550000)); g_rect(tx - 5, by + 9, 12, 4, HX(0x550000)); }
+  if (IN(2400, 3600)) p_word(tx, S.top + 12, "A BITE!");
+  if (S.t > 3600) { p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART); p_bubble(d.x + d.w / 2 + 2, d.y - 2, B_ASK); }
+  say(400, 2400, "FISHING|WITH DAD.");
+  say(2400, TL, "A BOOT.|LEO WINS.");
+}
+
+// --- 9-11: a tree house. One plank so far.
+static void st_treehouse(void) {
+  int dir = S.tree_x > S.W / 2 ? 1 : -1, lx = S.tree_x - dir * 16;
+  p_ladder(lx, S.tree_top + 24);
+  person(-1, lx, S.gy, dir < 0, 30);
+  int py = S.tree_top + (S.gy - S.tree_top) / 3, n = S.t < 2400 ? 1 : 1;
+  for (int k = 0; k < n; k++) { g_rect(S.tree_x - 20, py, 40, 5, K); g_rect(S.tree_x - 19, py + 1, 38, 3, HX(0xAA5500)); }
+  if (S.t < 2400 && blink(300)) p_word(S.tree_x, S.top + 12, "BANG!");
+  Box d = person(SPR_DAD_Y, S.tree_x - dir * 70, S.gy, dir > 0, 0);
+  if (S.t > 3600) p_bubble(d.x + d.w / 2 + 2, d.y - 2, B_ASK);
+  say(400, 2400, "A TREE|HOUSE.");
+  say(2400, TL, "ONE PLANK.|SO FAR.");
+}
+
+// --- 9-12: lights out. Torch on.
+static void st_torch(void) {
+  place(PL_HOME);
+  p_bed(X(40));
+  int dark = S.t > 1400;
+  if (dark) g_rect(S.L, S.top + 24, S.R - S.L, S.gy - S.top - 24, HX(0x000055));
+  p_blanket(X(40) - 26, S.gy - 30, 52);
+  if (S.t > 2400) { g_disc(X(40) + 10, S.gy - 22, 6, HX(0xFFFF55)); for (int k = 0; k < 3; k++) g_rect(X(40) - 14 + k * 9, S.gy - 30, 6, 2, HX(0xFFFFAA)); }
+  Box m = person(SPR_MUM_Y, lerp(S.R + 60, X(80), E(3800, 4600)), S.gy, true, 0);
+  if (S.t > 4600) p_bubble(m.x + m.w / 2 + 2, m.y - 2, B_BANG);
+  if (IN(400, 1400)) p_word(X(80), S.top + 30, "CLICK.");
+  say(400, 2400, "LIGHTS OUT.");
+  say(2400, TL, "TORCH ON.");
+}
+
+// --- 9-12: the school report goes into the tree.
+static void st_report(void) {
+  int dir = S.tree_x > S.W / 2 ? 1 : -1;
+  Box b = person(-1, S.tree_x - dir * 30, S.gy, dir < 0, S.t > 1600 && S.t < 2400 ? 8 : 0);
+  int u = E(1600, 2400), px = lerp(b.x + b.w / 2, S.tree_x, u), py = lerp(b.y + 30, S.tree_top + (S.gy - S.tree_top) / 3, u);
+  g_rect(px - 9, py - 7, 18, 14, K); g_rect(px - 8, py - 6, 16, 12, C_WHITE); g_rect(px - 6, py - 4, 2, 8, HX(0xFF0000)); g_rect(px - 6, py - 4, 6, 2, HX(0xFF0000)); g_rect(px - 6, py, 5, 2, HX(0xFF0000));
+  if (S.t > 3000) { Box d = person(SPR_DAD_Y, lerp(S.tree_x - dir * 100, S.tree_x - dir * 70, E(3000, 3800)), S.gy, dir < 0, 0); if (S.t > 4200) p_bubble(d.x + d.w / 2 + 2, d.y - 2, B_ASK); }
+  if (S.t > 2400 && S.t < 4200) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART);
+  say(400, 2400, "SCHOOL|REPORT.");
+  say(2400, TL, "SAFE IN|THE TREE.");
+}
+
+// --- 10-12: detective Leo follows the footprints. His own.
+static void st_detective(void) {
+  static const Key L[] = {{0, 70, KF_L, 0, 0}, {800, 70, KF_L, 0, 0}, {3000, 20, 1, 0, 0}, {3400, 20, KF_R, 0, 0}, {6000, 20, KF_R, 0, 0}};
+  Box b = TRACK(-1, L);
+  for (int k = 0; k < 8; k++) { int fx = X(14) + k * 16; g_rect(fx, S.gy - 3 - (k & 1) * 2, 5, 2, HX(0x550000)); }
+  p_mirror(b.x + (S.t < 3400 ? 2 : b.w - 2), S.gy - 18);
+  if (S.t > 3400) { int fx = b.x + b.w / 2; g_rect(fx - 8, S.gy - 3, 5, 2, HX(0x550000)); g_rect(fx + 3, S.gy - 5, 5, 2, HX(0x550000)); p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_BANG); }
+  say(400, 3000, "DETECTIVE|LEO.");
+  say(3000, TL, "HIS OWN|FOOTPRINTS.");
+}
+
+// --- 10-12: a paper plane in class. Direct hit.
+static void st_paper_plane(void) {
+  place(PL_SCHOOL);
+  Box b = person(-1, X(28), S.gy, false, 0);
+  Box t = person(SPR_GIRL, X(76), S.gy, true, 0);
+  int u = P(1200, 2600), px = lerp(b.x + b.w, t.x + 18, u), py = lerp(b.y + 20, t.y + 12, u) - a_hop(u, 20);
+  if (S.t > 1200) { int x = S.t < 2600 ? px : t.x + 18, y = S.t < 2600 ? py : t.y + 12; g_rect(x - 7, y - 1, 14, 3, K); g_rect(x - 6, y, 12, 1, C_WHITE); g_rect(x - 3, y - 4, 6, 4, K); g_rect(x - 2, y - 3, 4, 2, C_WHITE); }
+  if (IN(2600, 3600)) p_word(X(76), S.top + 12, "TAP.");
+  if (S.t > 3400) p_bubble(t.x + t.w / 2 + 2, t.y - 2, B_STORM);
+  if (S.t > 4200) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_TEAR);
+  say(400, 2600, "PAPER|PLANE.");
+  say(2600, TL, "DIRECT HIT.|DETENTION.");
+}
+
+// ======================================================================== teenage years (13-17): a fresh set
+// --- 13-15: a spot on his nose. The date is tomorrow.
+static void st_spot(void) {
+  place(PL_HOME);
+  Box b = person(-1, X(36), S.gy, false, 0);
+  p_mirror(b.x + b.w + 8, b.y + 14);
+  int nx = b.x + b.w / 2 - 1, ny = b.y + 17, r = S.t < 2400 ? 2 : 2 + a_m16(3, E(2400, 3200));
+  g_disc(nx, ny, r + 1, K); g_disc(nx, ny, r, HX(0xFF0000));
+  if (S.t > 3400) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_BANG);
+  say(400, 2400, "A SPOT.");
+  say(2400, TL, "THE DATE IS|TOMORROW.");
+}
+
+// --- 13-15: Mum marks his height on the door frame. Taller than Mum.
+static void st_taller(void) {
+  place(PL_HOME);
+  p_door(X(50), 0);
+  Box b = person(-1, X(40), S.gy, false, 0);
+  Box m = person(SPR_MUM, X(66), S.gy, true, S.t > 1200 && S.t < 2400 ? 6 : 0);
+  g_rect(X(50) + 10, m.y + 4, 8, 2, K);
+  if (S.t > 2400) { g_rect(X(50) + 10, b.y + 2, 8, 2, HX(0xFF0000)); p_bubble(m.x + m.w / 2 + 2, m.y - 2, B_HEART); }
+  say(400, 2400, "HOW TALL?");
+  say(2400, TL, "TALLER|THAN MUM.");
+}
+
+// --- 15-17: the first shave. One hair, three cuts.
+static void st_shave(void) {
+  place(PL_HOME);
+  Box b = person(-1, X(38), S.gy, false, 0);
+  p_mirror(b.x + b.w + 8, b.y + 14);
+  if (S.t < 2400) { g_rect(b.x + 10, b.y + 18, 20, 8, C_WHITE); int rx = b.x + 14 + sn(500, 6); g_rect(rx, b.y + 20, 8, 3, K); g_rect(rx + 6, b.y + 22, 2, 10, K); }
+  else for (int k = 0; k < 3; k++) { int px = b.x + 11 + k * 7, py = b.y + 18 + (k & 1) * 4; g_rect(px, py, 6, 3, K); g_rect(px + 1, py + 1, 4, 1, HX(0xFFAAAA)); }
+  if (IN(2400, 3400)) p_word(X(38), S.top + 12, "OUCH!");
+  say(400, 2400, "FIRST|SHAVE.");
+  say(2400, TL, "ONE HAIR.|THREE CUTS.");
+}
+
+// --- 14-17: on the phone. Still on the phone.
+static void st_phone_cord(void) {
+  place(PL_HOME);
+  Box b = person(-1, X(30), S.gy, false, 0);
+  p_phone(X(12), S.gy - 50, b.x + 5, b.y + 18);
+  static const Key D[] = {{0, 100, KF_L, 0, 0}, {800, 100, 1, 0, 0}, {2000, 74, 1, 0, 0}, {6000, 74, KF_L, 0, 0}};
+  Box d = TRACK(SPR_DAD, D);
+  if (S.t > 2400) p_bubble(d.x + d.w / 2 + 2, d.y - 2, B_WATCH);
+  if (S.t < 3000 && blink(500)) p_word(X(40), S.top + 12, "HA HA HA!");
+  say(400, 2400, "ON THE|PHONE.");
+  say(2400, TL, "STILL ON|THE PHONE.");
+}
+
+// --- 13-17: a snack. The whole fridge.
+static void st_fridge_raid(void) {
+  place(PL_HOME);
+  p_fridge(X(22), S.t < 3000);
+  Box b = person(-1, X(42), S.gy, false, S.t < 3000 && blink(300) ? 2 : 0);
+  for (int k = 0; k < 4 && S.t < 3000; k++) if (blink(200 + k * 50)) g_rect(b.x + b.w - 8, b.y + 22 + k * 3, 6, 3, k & 1 ? HX(0xFFAA00) : HX(0xFF5555));
+  Box m = person(SPR_MUM, lerp(S.R + 60, X(80), E(3000, 3800)), S.gy, true, 0);
+  if (IN(400, 3000)) p_word(X(42), S.top + 12, "CHOMP CHOMP!");
+  if (S.t > 3800) p_bubble(m.x + m.w / 2 + 2, m.y - 2, B_NOCAKE);
+  say(400, 3000, "A SNACK.");
+  say(3000, TL, "THE WHOLE|FRIDGE.");
+}
+
+// --- 13-15: a letter to Mila. Draft number 12.
+static void st_letter(void) {
+  place(PL_HOME);
+  p_desk(X(38));
+  Box b = person(-1, X(38), S.gy, false, 0);
+  int n = S.t / 450; if (n > 11) n = 11;
+  for (int k = 0; k < n; k++) { int px = X(56) + (k * 23) % 40, py = S.gy - 4 - (k / 4) * 6; g_disc(px, py, 4, K); g_disc(px, py, 3, C_WHITE); }
+  if (S.t > 4800) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART);
+  say(400, 2400, "A LETTER|TO MILA.");
+  say(2400, TL, "DRAFT|NUMBER 12.");
+}
+
+// --- 14-17: noon. Still asleep.
+static void st_noon_sleep(void) {
+  place(PL_HOME);
+  p_bed(X(40));
+  p_blanket(X(40) - 26, S.gy - 30, 52);
+  g_disc(X(40) - 18, S.gy - 34, 7, K); g_disc(X(40) - 18, S.gy - 34, 6, HX(0xFFAA55)); g_rect(X(40) - 25, S.gy - 42, 14, 5, HX(0x550000));
+  p_bubble(X(40) - 14, S.gy - 44, B_SLEEP);
+  Box m = person(SPR_MUM, lerp(S.R + 60, X(78), E(1400, 2400)), S.gy, true, 0);
+  if (IN(2400, 3400)) p_word(X(70), S.top + 12, "IT'S NOON!");
+  if (S.t > 3600) p_bubble(m.x + m.w / 2 + 2, m.y - 2, B_STORM);
+  say(400, 2400, "12:00.");
+  say(2400, TL, "STILL|ASLEEP.");
+}
+
+// --- 14-16: air guitar in front of the mirror. Mum saw.
+static void st_air_guitar(void) {
+  place(PL_HOME);
+  Box b = person(-1, X(38), S.gy, S.t < 3000 && blink(400), S.t < 3000 ? a_hop((S.tr % 400) * 163, 5) : 0);
+  if (S.t < 3000) p_notes(b.x + b.w + 4, b.y + 4);
+  Box m = person(SPR_MUM, lerp(S.R + 60, X(78), E(2200, 3000)), S.gy, true, 0);
+  if (IN(400, 3000)) p_word(X(38), S.top + 12, "WAAAOW!");
+  if (S.t > 3000) { p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_BANG); p_bubble(m.x + m.w / 2 + 2, m.y - 2, B_HEART); }
+  say(400, 2400, "AIR GUITAR.");
+  say(2400, TL, "MUM SAW.");
+}
+
+// --- 13-16: copying Max's homework. Same mistakes.
+static void st_copy(void) {
+  place(PL_SCHOOL);
+  Box b = person(-1, X(36), S.gy, false, 0);
+  Box m = person(SPR_MAX_TEEN, X(62), S.gy, true, 0);
+  for (int k = 0; k < 2; k++) { int px = k ? m.x + 6 : b.x + b.w - 6, py = b.y + 30; g_rect(px - 7, py - 5, 14, 10, K); g_rect(px - 6, py - 4, 12, 8, C_WHITE); if (S.t > 2400) { g_line(px - 4, py - 2, px + 2, py + 2, HX(0xFF0000)); g_line(px - 4, py + 2, px + 2, py - 2, HX(0xFF0000)); } }
+  if (IN(2400, 3600)) p_word(X(50), S.top + 12, "BOTH: 2/10");
+  if (S.t > 3600) p_bubble(m.x + m.w / 2 + 2, m.y - 2, B_ASK);
+  say(400, 2400, "MAX'S|HOMEWORK.");
+  say(2400, TL, "SAME|MISTAKES.");
+}
+
+// --- 13-17: kick-ups. ...The window.
+static void st_kickups(void) {
+  place(PL_BACKDOOR);
+  int wx = X(84), wy = S.gy - 66;
+  g_rect(wx - 11, wy - 9, 22, 18, K); g_rect(wx - 10, wy - 8, 20, 16, HX(0x55AAFF));
+  if (S.t > 2900) { g_line(wx - 8, wy - 6, wx + 2, wy + 2, K); g_line(wx + 2, wy + 2, wx + 8, wy - 4, K); g_line(wx + 2, wy + 2, wx - 2, wy + 7, K); }
+  Box b = person(-1, X(40), S.gy, false, 0);
+  int k = S.t < 2400, by = k ? S.gy - 10 - a_hop((S.tr % 500) * 131, 30) : 0;
+  if (k) p_ball(b.x + b.w / 2 + 6, by);
+  else if (S.t < 2900) { int u = P(2400, 2900); p_ball(lerp(b.x + b.w / 2, wx, u), lerp(S.gy - 10, wy, u)); }
+  if (IN(2900, 4000)) p_word(X(80), S.top + 12, "CRASH!");
+  if (k && blink(500)) p_word(X(40), S.top + 12, "47... 48...");
+  if (S.t > 3600) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_BANG);
+  say(400, 2400, "KICK-UPS.");
+  say(2400, TL, "...THE|WINDOW.");
+}
+
+// --- 15-17: a paper round. On the roof. Again.
+static void st_paper_round(void) {
+  int hx = X(60), hy = S.gy - 40;
+  g_rect(hx - 20, hy, 40, 40, K); g_rect(hx - 19, hy + 1, 38, 39, HX(0xFFFFAA)); g_rect(hx - 5, hy + 18, 10, 22, HX(0xAA5500));
+  for (int j = 0; j < 6; j++) { int w = 4 + j * 4; g_rect(hx - w - 1, hy - 24 + j * 4, 2 * w + 2, 5, K); g_rect(hx - w, hy - 23 + j * 4, 2 * w, 3, HX(0xFF5555)); }
+  int u = P(400, 4400), x = lerp(X(-10), X(110), u);
+  p_bike(x, S.gy);
+  person(-1, x, S.gy, false, 4);
+  int t0 = 1800, v = P(t0, t0 + 700);
+  if (S.t > t0) { int px = S.t < t0 + 700 ? lerp(X(40), X(60), v) : X(60), py = S.t < t0 + 700 ? S.gy - 40 - a_hop(v, 50) : hy - 26; g_rect(px - 5, py - 3, 10, 6, K); g_rect(px - 4, py - 2, 8, 4, C_WHITE); }
+  if (S.t > 2600) p_word(X(50), S.top + 12, "...THE ROOF.");
+  say(400, 2600, "PAPER|ROUND.");
+  say(2600, TL, "ON THE ROOF.|AGAIN.");
+}
+
+// --- 15-17: smelling nice for Rosa. Too nice.
+static void st_cologne(void) {
+  place(PL_HOME);
+  Box b = person(-1, X(36), S.gy, false, 0);
+  if (S.t > 800) for (int k = 0; k < 10; k++) { int r = a_m16(10 + k * 4, E(800, 2800)); g_disc(b.x + b.w / 2 + (k * 37) % (2 * r + 1) - r, b.y + 20 - (k * 13) % (r + 1), 3, HX(0xAAFFAA)); }
+  Box m = person(SPR_MUM, X(74), S.gy, true, S.t > 3000 && blink(250) ? 3 : 0);
+  if (IN(800, 2400)) p_word(X(36), S.top + 12, "PSST! PSST!");
+  if (S.t > 3000) p_word(X(70), S.top + 12, "COUGH!");
+  say(400, 2600, "SMELL|NICE.");
+  say(2600, TL, "TOO NICE.");
+}
+
+// --- 13-16: my diary. Max's diary now.
+static void st_diary(void) {
+  place(PL_HOME);
+  Box b = person(-1, X(34), S.gy, false, 0);
+  int u = E(2400, 3000);
+  p_book(lerp(b.x + b.w - 2, X(70) - 14, u), b.y + 30);
+  Box m = person(SPR_MAX_TEEN, lerp(S.R + 60, X(72), E(1400, 2400)), S.gy, true, 0);
+  if (IN(3000, 4600) && blink(500)) p_word(X(74), S.top + 12, "DEAR MILA");
+  if (S.t > 4600) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_BANG);
+  say(400, 2400, "MY DIARY.");
+  say(2400, TL, "MAX'S|DIARY NOW.");
+}
+
+// --- 13-17: Saturday chores. The car wash becomes a water fight with Dad.
+static void st_water_fight(void) {
+  Box b = person(-1, X(34), S.gy, false, IN(2400, 4400) ? a_hop((S.tr % 400) * 163, 4) : 0);
+  Box d = person(SPR_DAD, X(70), S.gy, true, 0);
+  if (S.t > 1200) for (int k = 0; k < 6; k++) { int u = ((S.tr + k * 113) % 600) * 109; g_rect(lerp(d.x + 4, b.x + b.w - 4, u), lerp(d.y + 34, b.y + 10, u) - a_hop(u, 16), 3, 3, HX(0x55AAFF)); }
+  if (S.t > 2400) for (int k = 0; k < 6; k++) { int u = ((S.tr + k * 97) % 600) * 109; g_rect(lerp(b.x + b.w - 4, d.x + 6, u), lerp(b.y + 30, d.y + 8, u) - a_hop(u, 16), 3, 3, HX(0x55AAFF)); }
+  g_rect(d.x - 2, d.y + 34, 8, 6, K); g_rect(d.x - 1, d.y + 35, 6, 4, HX(0xFFFF00));
+  if (IN(1200, 2400)) p_word(X(50), S.top + 12, "SPLOSH!");
+  if (S.t > 4400) { p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART); p_bubble(d.x + d.w / 2 + 2, d.y - 2, B_HEART); }
+  say(400, 2400, "WASH THE|STEPS, LEO.");
+  say(2400, TL, "WATER|FIGHT.");
+}
+
+// ======================================================================== young man (18-28): a fresh set
+// --- 18-22: his own laundry. Everything pink.
+static void st_laundry(void) {
+  place(PL_FLAT);
+  Box b = person(-1, X(36), S.gy, false, 0);
+  int pink = S.t > 2400;
+  for (int k = 0; k < 3; k++) { int sx = X(58) + k * 14, sy = S.top + 40; g_line(X(50), sy - 4, X(96), sy - 4, K); g_rect(sx - 5, sy - 3, 10, 12, K); g_rect(sx - 4, sy - 2, 8, 10, pink ? HX(0xFFAAFF) : C_WHITE); }
+  g_rect(X(58) - 1, S.top + 38, 4, 4, HX(0xFF0000));
+  if (IN(2400, 3400)) p_word(X(70), S.top + 12, "HM.");
+  if (S.t > 3400) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_ASK);
+  say(400, 2400, "HIS OWN|LAUNDRY.");
+  say(2400, TL, "ONE RED|SOCK.");
+}
+
+// --- 18-23: cooking in the flat. Smoke alarm.
+static void st_smoke(void) {
+  place(PL_FLAT);
+  Box b = person(-1, X(40), S.gy, false, IN(2400, 4400) ? a_hop((S.tr % 400) * 163, 4) : 0);
+  p_pan(b.x + b.w + 4, b.y + 34, S.t > 1200);
+  if (S.t > 2400) { g_disc(X(70), S.top + 30, 5, K); g_disc(X(70), S.top + 30, 4, blink(200) ? HX(0xFF0000) : C_WHITE); p_word(X(70), S.top + 12, "BEEP! BEEP!"); }
+  if (S.t > 3200) { int fx = b.x + b.w + 10 + sn(300, 6); g_rect(fx - 6, b.y + 6, 12, 3, K); g_rect(fx - 5, b.y + 7, 10, 1, C_WHITE); }
+  say(400, 2400, "DINNER.");
+  say(2400, TL, "SMOKE|ALARM.");
+}
+
+// --- 19-24: 6 a.m. Snooze. Snooze.
+static void st_snooze(void) {
+  place(PL_FLAT);
+  p_bed(X(40));
+  p_blanket(X(40) - 26, S.gy - 30, 52);
+  g_disc(X(40) - 18, S.gy - 34, 7, K); g_disc(X(40) - 18, S.gy - 34, 6, HX(0xFFAA55));
+  int ring = (S.t % 2000) < 900;
+  g_disc(X(64), S.gy - 30, 6, K); g_disc(X(64), S.gy - 30, 5, C_WHITE); g_rect(X(64) - 7, S.gy - 24, 14, 4, K);
+  if (ring) { p_word(X(64), S.top + 12, "RIIING!"); g_rect(X(64) - 9 + sn(80, 2), S.gy - 38, 4, 3, K); }
+  else { int hx = X(40) + 4; g_rect(hx, S.gy - 34, 20, 4, K); g_rect(hx + 1, S.gy - 33, 18, 2, HX(0xFFAA55)); p_bubble(X(40) - 14, S.gy - 44, B_SLEEP); }
+  say(400, 2400, "6 A.M.");
+  say(2400, TL, "SNOOZE.|SNOOZE.");
+}
+
+// --- 19-22: a moustache. Mum isn't sure.
+static void st_tache(void) {
+  Box b = person(-1, X(36), S.gy, false, 0);
+  g_rect(b.x + b.w / 2 - 7, b.y + 20, 14, 3, HX(0x550000));
+  Box m = person(SPR_MUM, X(68), S.gy, true, 0);
+  if (S.t > 1400 && S.t < 3000) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART);
+  if (IN(1400, 3000)) p_word(X(36), S.top + 12, "DASHING?");
+  if (S.t > 3000) { p_bubble(m.x + m.w / 2 + 2, m.y - 2, B_ASK); p_word(X(68), S.top + 12, "HMMM..."); }
+  say(400, 2400, "A MOUSTACHE.");
+  say(2400, TL, "MUM ISN'T|SURE.");
+}
+
+// --- 18-24: Mum visits with soup. Soup for a week.
+static void st_mum_soup(void) {
+  place(PL_FLAT);
+  Box b = person(-1, X(30), S.gy, false, 0);
+  static const Key M[] = {{0, 104, KF_L, 0, 0}, {300, 104, 1, 0, 0}, {1800, 64, 1, 0, 0}, {6000, 64, KF_L, 0, 0}};
+  Box m = TRACK(SPR_MUM, M);
+  int n = S.t < 2400 ? 1 : 1 + (S.t - 2400) / 600; if (n > 5) n = 5;
+  for (int k = 0; k < n; k++) { int px = X(46) + (k % 3) * 12 - 6, py = S.gy - 8 - (k / 3) * 9; g_rect(px - 6, py - 4, 12, 9, K); g_rect(px - 5, py - 3, 10, 7, HX(0xAAAAAA)); g_rect(px - 5, py - 3, 10, 2, HX(0xFF5500)); }
+  if (S.t > 4400) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART);
+  say(400, 2400, "MUM'S|VISIT.");
+  say(2400, TL, "SOUP FOR|A WEEK.");
+}
+
+// --- 21-26: a tiny spring jumps out of a watch. Somewhere.
+static void st_spring(void) {
+  place(PL_WORKSHOP);
+  Box b = person(-1, X(40), S.gy, false, 0);
+  int u = P(1400, 2000), sx = lerp(b.x + b.w - 4, X(76), u), sy = lerp(b.y + 30, S.gy - 3, u) - a_hop(u, 30);
+  if (S.t > 1400 && S.t < 2000) p_ring(sx, sy, HX(0xFFFF55));
+  if (IN(1400, 2400)) p_word(X(60), S.top + 12, "PING!");
+  if (S.t > 2400) { p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_ASK); if (blink(400)) p_ring(X(76), S.gy - 3, HX(0xFFFF55)); }
+  say(400, 2400, "A TINY|SPRING.");
+  say(2400, TL, "SOMEWHERE|IN HERE.");
+}
+
+// --- 18-30: arm wrestling with Max at the pub. Max wins. Again.
+static void st_arm_wrestle(void) {
+  place(PL_PUB);
+  Box b = person(-1, X(36), S.gy, false, S.t < 2400 ? (blink(150) ? 2 : 0) : 0);
+  Box m = person(SPR_MAX, X(64), S.gy, true, 0);
+  p_bar(X(26), X(74));
+  int u = S.t < 2400 ? 32768 + sn(300, 6000) : 32768 + a_m16(26000, E(2400, 2800));
+  int hx = lerp(b.x + b.w - 6, m.x + 6, u);
+  g_rect(hx - 4, S.gy - 52, 8, 8, K); g_rect(hx - 3, S.gy - 51, 6, 6, HX(0xFFAA55));
+  if (IN(2400, 3400)) p_word(X(50), S.top + 12, "THUNK!");
+  if (S.t > 3400) p_bubble(m.x + m.w / 2 + 2, m.y - 2, B_HEART);
+  say(400, 2400, "ARM|WRESTLING.");
+  say(2400, TL, "MAX WINS.|AGAIN.");
+}
+
+// --- 18-23: rent day. One coin short.
+static void st_rent(void) {
+  place(PL_FLAT);
+  Box b = person(-1, X(40), S.gy, false, 0);
+  int n = S.t < 2400 ? S.t / 300 : 8;
+  for (int k = 0; k < n; k++) p_coin(X(28) + (k % 4) * 8, S.gy - 22 - (k / 4) * 8);
+  g_rect(X(22), S.gy - 16, 34, 3, K);
+  if (S.t > 2600) { g_rect(X(22) + 30, S.gy - 30, 7, 7, K); g_rect(X(22) + 31, S.gy - 29, 5, 5, HX(0x000055)); p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_ASK); }
+  if (IN(2600, 3600)) p_word(X(40), S.top + 12, "...99?");
+  say(400, 2400, "RENT DAY.");
+  say(2400, TL, "ONE COIN|SHORT.");
+}
+
+// --- 24-26: dance lessons with Ada. Her toes survived.
+static void st_dance_lesson(void) {
+  place(PL_DANCE);
+  int st = (S.tr / 400) & 1;
+  Box b = person(-1, X(42) + st * 4, S.gy, false, st ? 2 : 0);
+  Box a = person(SPR_ADA_24, X(60) + st * 4, S.gy, true, (S.tr / 400) % 3 == 0 && S.t > 1200 ? 5 : 0);
+  if (S.t > 1200 && (S.tr / 400) % 3 == 0) p_word(X(60), S.top + 12, "OW!");
+  p_notes(X(20), S.top + 40);
+  if (S.t > 4200) p_bubble(a.x + a.w / 2 + 2, a.y - 2, B_HEART);
+  say(400, 2400, "DANCE|LESSONS.");
+  say(2400, TL, "HER TOES|SURVIVED.");
+}
+
+// --- 24-28: a picnic. The ants say thank you.
+static void st_picnic(void) {
+  p_blanket(X(20), S.gy - 6, X(80) - X(20));
+  Box b = person(-1, X(32), S.gy, false, 0);
+  Box a = person(SPR_ADA_24, X(66), S.gy, true, 0);
+  int u = P(1400, 4400), sx = lerp(X(50), X(100), u);
+  g_rect(sx - 6, S.gy - 12, 12, 6, K); g_rect(sx - 5, S.gy - 11, 10, 1, HX(0xFFAA55)); g_rect(sx - 5, S.gy - 10, 10, 2, HX(0x55AA00)); g_rect(sx - 5, S.gy - 8, 10, 1, HX(0xFFAA55));
+  if (S.t > 1400) for (int k = 0; k < 5; k++) g_rect(sx - 8 + k * 4, S.gy - 4 - (k & 1), 2, 2, K);
+  if (S.t > 3000) { p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_ASK); p_bubble(a.x + a.w / 2 + 2, a.y - 2, B_ASK); }
+  say(400, 2400, "A PICNIC.");
+  say(2400, TL, "THE ANTS|SAY THANKS.");
+}
+
+// --- 24-27: one umbrella. She gets all of it.
+static void st_one_umbrella(void) {
+  p_rain(30);
+  Box b = person(-1, X(40), S.gy, false, 0);
+  Box a = person(SPR_ADA_24, X(56), S.gy, true, 0);
+  p_umbrella(a.x + a.w / 2 + (S.t > 2400 ? 0 : -8), a.y - 10, HX(0xFF0000));
+  for (int k = 0; k < 6; k++) g_rect(b.x + 8 + (k * 7) % 24, b.y + 4 + (k * 13) % 50, 2, 4, HX(0x55AAFF));
+  if (S.t > 3000) p_bubble(a.x + a.w / 2 + 6, a.y - 14, B_HEART);
+  if (S.t > 3400) p_word(X(40), S.top + 12, "DRIP.");
+  say(400, 2400, "ONE|UMBRELLA.");
+  say(2400, TL, "SHE GETS|ALL OF IT.");
+}
+
+// --- 25-26: Ada meets Mum and Dad. Dad's joke. Silence.
+static void st_parents(void) {
+  place(PL_HOME);
+  Box a = person(SPR_ADA_24, X(22), S.gy, false, 0);
+  Box b = person(-1, X(40), S.gy, false, 0);
+  Box d = person(SPR_DAD, X(64), S.gy, true, IN(1400, 2400) && blink(200) ? 3 : 0);
+  person(SPR_MUM, X(84), S.gy, true, 0);
+  if (IN(1400, 2400)) p_word(X(64), S.top + 12, "HA HA HA!");
+  if (IN(2600, 4000)) p_word(X(50), S.top + 12, "...");
+  if (S.t > 4000) { p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_STORM); p_bubble(a.x + a.w / 2 + 2, a.y - 2, B_HEART); }
+  say(400, 2400, "MEET THE|PARENTS.");
+  say(2400, TL, "DAD'S JOKE.|SILENCE.");
+}
+
+// --- 27-28: moving in together. She carries more.
+static void st_moving_in(void) {
+  static const Key L[] = {{0, -10, 1, 0, 0}, {3000, 40, 1, 0, 0}, {6000, 40, KF_R, 0, 0}};
+  static const Key A[] = {{0, -40, 1, 0, 0}, {3400, 66, 1, 0, 0}, {6000, 66, KF_R, 0, 0}};
+  Box b = TRACK(-1, L);
+  Box a = TRACK(SPR_ADA_24, A);
+  g_rect(b.x + b.w - 8, b.y + 26, 12, 10, K); g_rect(b.x + b.w - 7, b.y + 27, 10, 8, HX(0xAA5500));
+  for (int k = 0; k < 2; k++) { g_rect(a.x + 6, a.y - 12 - k * 13, 28, 14, K); g_rect(a.x + 7, a.y - 11 - k * 13, 26, 12, HX(0xAA5500)); }
+  g_rect(a.x + 2, a.y - 1, 4, 14, K); g_rect(a.x + a.w - 6, a.y - 1, 4, 14, K);
+  if (S.t > 3600) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART);
+  say(400, 2400, "MOVING IN.");
+  say(2400, TL, "SHE CARRIES|MORE.");
+}
+
+// --- 19-28: cycling to work. Flat tyre. Walking to work.
+static void st_flat_tyre(void) {
+  int u = P(400, 2400), x = S.t < 2400 ? lerp(X(-10), X(40), u) : lerp(X(40), X(110), P(3000, 6000));
+  p_bike(x, S.gy);
+  person(-1, S.t < 2400 ? x : x - 18, S.gy, false, S.t < 2400 ? 4 : 0);
+  if (IN(2400, 3200)) p_word(X(40), S.top + 12, "PSSSSST.");
+  if (S.t > 3000) p_bubble(x - 16, S.gy - 76, B_STORM);
+  say(400, 2400, "CYCLING|TO WORK.");
+  say(2400, TL, "FLAT TYRE.|WALKING.");
+}
+
+// --- 24-28: their song on the radio. They dance in the kitchen.
+static void st_our_song(void) {
+  place(PL_FLAT);
+  p_radio(X(16), S.gy - 46);
+  p_notes(X(24), S.gy - 64);
+  int on = S.t > 1400;
+  Box b = person(-1, X(42) + (on ? sn(1200, 6) : 0), S.gy, false, on ? a_hop((S.tr % 600) * 109, 3) : 0);
+  Box a = person(SPR_ADA_24, X(58) + (on ? sn(1200, 6) : 0), S.gy, true, on ? a_hop(((S.tr + 300) % 600) * 109, 3) : 0);
+  if (S.t > 3000) { p_heart(X(50), S.top + 40 - a_m16(10, P(3000, 6000)), C_PINK); }
+  say(400, 1400, "OUR SONG!");
+  say(1400, TL, "DANCING IN|THE KITCHEN.");
+}
+
+// --- 21-30: Max needs help moving a sofa. Up the stairs. Stuck.
+static void st_sofa(void) {
+  Box b = person(-1, X(30), S.gy, false, 0);
+  Box m = person(SPR_MAX, X(70), S.gy, true, 0);
+  g_rect(b.x + b.w - 8, b.y + 24, m.x - b.x - b.w + 16, 18, K); g_rect(b.x + b.w - 7, b.y + 25, m.x - b.x - b.w + 14, 16, HX(0x5555AA)); g_rect(b.x + b.w - 7, b.y + 25, 6, 16, HX(0x0000AA)); g_rect(m.x + 3, m.y + 25, 6, 16, HX(0x0000AA));
+  if (S.t > 1400 && blink(300)) p_word(X(50), S.top + 12, S.t < 3000 ? "LIFT!" : "PIVOT!");
+  if (S.t > 3600) { p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_STORM); p_bubble(m.x + m.w / 2 + 2, m.y - 2, B_STORM); }
+  say(400, 2400, "MAX MOVES|HOUSE.");
+  say(2400, TL, "THE SOFA|WON'T.");
+}
+
+// ======================================================================== young father (29-44): a fresh set
+// --- 29-31: Leo changes a nappy. Surprise. Again.
+static void st_nappy_dad(void) {
+  place(PL_HOME);
+  int kx = X(34);
+  g_rect(kx - 24, S.gy - 4, 48, 4, K); g_rect(kx - 23, S.gy - 3, 46, 3, HX(0xFFAAFF));
+  person(S.kid, kx, S.gy - 3, false, 0);
+  Box b = person(-1, X(64), S.gy, true, IN(2400, 2700) ? 4 : 0);
+  if (IN(800, 2400)) { g_rect(b.x + 14, b.y + 15, 8, 6, K); g_rect(b.x + 15, b.y + 16, 6, 4, HX(0xFFAA55)); }
+  if (IN(2400, 4600)) for (int k = 0; k < 9; k++) { int u = k * 7281; g_rect(lerp(kx + 2, b.x + 14, u) - 2, S.gy - 14 - a_hop(u, 40) - 2, 5, 5, K); g_rect(lerp(kx + 2, b.x + 14, u) - 1, S.gy - 14 - a_hop(u, 40) - 1, 3, 3, HX(0xFFFF00)); }
+  if (S.t > 3600) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_BANG);
+  say(400, 2400, "NAPPY|CHANGE.");
+  say(2400, TL, "SURPRISE.|AGAIN.");
+}
+
+// --- 31-38: on Dad's shoulders. Mind the tree.
+static void st_shoulders(void) {
+  int dir = S.tree_x > S.W / 2 ? 1 : -1;
+  int x = lerp(S.tree_x - dir * 80, S.tree_x - dir * 12, E(400, 2400));
+  Box b = person(-1, x, S.gy, dir < 0, 0);
+  Box k = person(S.kid, x, S.gy, dir < 0, b.h - 16);
+  if (IN(2400, 3400)) p_word(S.tree_x, S.top + 12, "BONK!");
+  if (S.t > 2400) { int u = P(2400, 3200); p_apple(S.tree_x + 6, lerp(S.tree_top + 20, S.gy - 5, u)); p_bubble(k.x + k.w / 2 + 2, k.y - 2, B_HEART); }
+  say(400, 2400, "ON DAD'S|SHOULDERS.");
+  say(2400, TL, "MIND|THE TREE.");
+}
+
+// --- 35-38: the tooth fairy. Caught.
+static void st_tooth_fairy(void) {
+  place(PL_HOME);
+  g_rect(S.L, S.top + 24, S.R - S.L, S.gy - S.top - 24, HX(0x000055));
+  p_bed(X(34));
+  p_blanket(X(34) - 26, S.gy - 30, 52);
+  g_disc(X(34) - 18, S.gy - 34, 7, K); g_disc(X(34) - 18, S.gy - 34, 6, HX(0xFFAA55));
+  static const Key L[] = {{0, 100, KF_L, 0, 0}, {300, 100, 1, 0, 0}, {2000, 56, 1, 0, 0}, {6000, 56, KF_L, 0, 0}};
+  Box b = TRACK(-1, L);
+  if (IN(2000, 2800)) p_coin(lerp(b.x + 6, X(34) - 22, P(2000, 2800)), S.gy - 30);
+  if (S.t > 2800) { g_rect(X(34) - 16, S.gy - 37, 3, 3, C_WHITE); g_rect(X(34) - 21, S.gy - 37, 3, 3, C_WHITE); p_word(X(34), S.top + 12, "DAD?"); p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_BANG); }
+  say(400, 2800, "THE TOOTH|FAIRY.");
+  say(2800, TL, "CAUGHT.");
+}
+
+// --- 35-44: the school run. Where's the other shoe?
+static void st_school_run(void) {
+  place(PL_HOME);
+  Box b = person(-1, X(40) + sn(700, 20), S.gy, (S.tr / 700) & 1, 0);
+  Box k = person(S.kid, X(70), S.gy, true, 0);
+  g_rect(k.x + 10, S.gy - 4, 9, 4, HX(0xFF0000));
+  if (S.t > 1200) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_ASK);
+  if (S.t > 3600) { int u = P(3600, 4200); g_rect(lerp(X(10), k.x + 22, u) - 4, S.gy - 4 - a_hop(u, 20), 9, 4, HX(0xFF0000)); p_word(X(30), S.top + 12, "IN THE FRIDGE!"); }
+  say(400, 2400, "SCHOOL RUN.");
+  say(2400, TL, "WHERE'S|THE OTHER|SHOE?");
+}
+
+// --- 34-40: don't let go! He let go. She rode.
+static void st_let_go(void) {
+  int u = P(400, 4400), x = lerp(X(4), X(80), u);
+  p_bike(x, S.gy);
+  person(S.kid, x, S.gy, false, 4);
+  int bx = S.t < 2400 ? x - 26 : lerp(x - 26, X(36), P(2400, 3000));
+  Box b = person(-1, S.t < 3000 ? bx : X(36), S.gy, false, 0);
+  if (S.t < 2400) p_word(X(40), S.top + 12, "DON'T LET GO!");
+  if (S.t > 3400) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART);
+  say(400, 2400, "DON'T|LET GO!");
+  say(2400, TL, "HE LET GO.|SHE RODE.");
+}
+
+// --- 32-40: a drawing for Dad. It's a... horse?
+static void st_drawing(void) {
+  place(PL_HOME);
+  Box b = person(-1, X(64), S.gy, true, 0);
+  Box k = person(S.kid, X(36), S.gy, false, 0);
+  int px = lerp(k.x + k.w, b.x + 6, E(600, 1600)), py = k.y + 20;
+  g_rect(px - 11, py - 9, 22, 18, K); g_rect(px - 10, py - 8, 20, 16, C_WHITE);
+  g_rect(px - 6, py - 2, 10, 5, HX(0xAA5500)); g_rect(px - 6, py + 3, 2, 3, K); g_rect(px + 2, py + 3, 2, 3, K); g_rect(px + 3, py - 5, 3, 4, HX(0xAA5500));
+  if (S.t > 2400) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_ASK);
+  if (S.t > 3800) p_bubble(k.x + k.w / 2 + 2, k.y - 2, B_HEART);
+  say(400, 2400, "FOR YOU,|DAD.");
+  say(2400, 3800, "A...|HORSE?");
+  say(3800, TL, "IT'S DAD.");
+}
+
+// --- 39-44: Tom against Dad. Tom wins.
+static void st_tom_dribble(void) {
+  static const Key T[] = {{0, 20, 1, 0, 0}, {1200, 40, 1, 0, 0}, {1500, 46, 1, 0, 6}, {2400, 70, 1, 0, 0}, {6000, 70, KF_R, 0, 0}};
+  Box t = TRACK(S.kid, T);
+  Box b = person(-1, X(52), S.gy, true, IN(1300, 1700) ? 6 : 0);
+  int bx = S.t < 2400 ? t.x + t.w : lerp(t.x + t.w, X(96), P(2400, 3000));
+  p_ball(bx, S.gy - 6);
+  if (IN(3000, 4200)) p_word(X(80), S.top + 12, "GOAL!");
+  if (S.t > 3600) { p_bubble(t.x + t.w / 2 + 2, t.y - 2, B_HEART); p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_STORM); }
+  say(400, 2400, "TOM VS|DAD.");
+  say(2400, TL, "TOM WINS.");
+}
+
+// --- 35-44: a customer's alarm clock rings. All day.
+static void st_ringing(void) {
+  place(PL_WORKSHOP);
+  Box b = person(-1, X(40), S.gy, false, 0);
+  int cx = b.x + b.w + 6, cy = b.y + 30, ring = (S.t % 1600) < 800;
+  g_disc(cx, cy, 7, K); g_disc(cx, cy, 6, HX(0xFF5555)); g_disc(cx, cy, 4, C_WHITE); g_rect(cx - 7, cy - 9, 4, 3, K); g_rect(cx + 3, cy - 9, 4, 3, K);
+  if (ring) p_word(X(56), S.top + 12, "BRRRING!");
+  if (S.t > 3000) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_STORM);
+  say(400, 2400, "FIX MY|ALARM CLOCK.");
+  say(2400, TL, "IT RINGS.|ALL DAY.");
+}
+
+// --- 29-44: the Sunday paper. Peace and quiet?
+static void st_sunday_paper(void) {
+  Box b = person(-1, X(36), S.gy, false, 0);
+  g_rect(b.x + 6, b.y + 14, 30, 24, K); g_rect(b.x + 7, b.y + 15, 28, 22, C_WHITE);
+  for (int k = 0; k < 5; k++) g_rect(b.x + 9, b.y + 18 + k * 4, 24 - (k & 1) * 8, 1, HX(0x555555));
+  if (S.t > 1800) { int x = lerp(S.R + 40, X(70), E(1800, 2600)); Box k = person(S.kid, x + sn(300, 4), S.gy, true, a_hop((S.tr % 300) * 218, 8)); if (S.t > 2600 && S.t < 4200) p_word(X(56), S.top + 12, "DAD! DAD!"); }
+  if (S.t > 4200) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_STORM);
+  say(400, 1800, "THE SUNDAY|PAPER.");
+  say(1800, TL, "PEACE AND|QUIET?");
+}
+
+// --- 31-38: higher! ...Too high.
+static void st_swing(void) {
+  int dir = S.tree_x > S.W / 2 ? 1 : -1;
+  int sw = S.t < 2400 ? sn(1000, 14) : sn(700, 24);
+  int sx = S.tree_x - dir * 22 + sw;
+  int px = S.tree_x - dir * 22;
+  for (int e = -12; e <= 12; e += 24) for (int w = 0; w < 2; w++) g_line(px + e + w, S.tree_top + 30, sx + e + w, S.gy - 30, HX(0xFFAA55));
+  person(S.kid, sx, S.gy - 28, false, 0);
+  g_rect(sx - 15, S.gy - 30, 30, 5, K); g_rect(sx - 14, S.gy - 29, 28, 3, HX(0xAA5500));
+  Box b = person(-1, S.tree_x - dir * 80, S.gy, dir < 0, 0);
+  if (S.t > 2400 && S.t < 4000) p_word(sx, S.top + 12, "WHEEE!");
+  if (S.t > 4000) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_BANG);
+  say(400, 2400, "HIGHER!");
+  say(2400, TL, "...TOO HIGH!");
+}
+
+// --- 34-42: camping in the garden. Rain.
+static void st_camping(void) {
+  int tx = X(40);
+  for (int j = 0; j < 7; j++) { int w = 4 + j * 5; g_rect(tx - w - 1, S.gy - 36 + j * 5, 2 * w + 2, 6, K); g_rect(tx - w, S.gy - 35 + j * 5, 2 * w, 4, HX(0x00AA55)); }
+  g_rect(tx - 5, S.gy - 12, 10, 12, K);
+  Box b = person(-1, X(72), S.gy, true, 0);
+  if (S.t > 2400) { p_rain(30); p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_STORM); }
+  if (S.t < 2400) p_word(X(56), S.top + 12, "ADVENTURE!");
+  say(400, 2400, "CAMPING.");
+  say(2400, TL, "IN THE|GARDEN.|RAIN.");
+}
+
+// --- 36-44: help with homework. Dad needs help.
+static void st_help_maths(void) {
+  place(PL_HOME);
+  p_desk(X(34));
+  Box k = person(S.kid, X(34), S.gy, false, 0);
+  Box b = person(-1, X(60), S.gy, true, 0);
+  if (IN(1200, 3000)) p_word(X(48), S.top + 12, "7 X 8 = ...");
+  if (S.t > 3000) p_word(X(34), S.top + 12, "56, DAD.");
+  say(400, 2400, "HELP WITH|HOMEWORK.");
+  say(2400, TL, "DAD NEEDS|HELP.");
+}
+
+// --- 29-37: Grandpa visits. Sweets for dinner.
+static void st_grandpa_visit(void) {
+  Box d = person(SPR_DAD, X(70), S.gy, true, 0);
+  Box k = person(S.kid, X(48), S.gy, false, S.t > 1400 ? a_hop((S.tr % 400) * 163, 4) : 0);
+  Box b = person(-1, X(20), S.gy, false, 0);
+  if (S.t > 1000) for (int i = 0; i < 3; i++) { int u = P(1000 + i * 300, 1600 + i * 300); int x = lerp(d.x + 4, k.x + k.w - 4, u), y = lerp(d.y + 34, k.y + 20, u); g_rect(x - 3, y - 2, 6, 4, K); g_rect(x - 2, y - 1, 4, 2, i & 1 ? HX(0xFF55AA) : HX(0xFFFF00)); }
+  if (S.t > 3000) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_STORM);
+  if (S.t > 3000) p_bubble(d.x + d.w / 2 + 2, d.y - 2, B_HEART);
+  say(400, 2400, "GRANDPA'S|VISIT.");
+  say(2400, TL, "SWEETS FOR|DINNER.");
+}
+
+// --- 29-44: Grandma knitted a jumper. One size fits all.
+static void st_jumper(void) {
+  Box m = person(SPR_MUM, X(70), S.gy, true, 0);
+  Box b = person(-1, X(38), S.gy, false, 0);
+  if (S.t > 2000) { int h = a_m16(b.h - 30, E(2000, 2600)); g_rect(b.x - 6, b.y + 30, b.w + 12, h + 2, K); g_rect(b.x - 5, b.y + 31, b.w + 10, h, HX(0x55AA55)); for (int k = 0; k < 3; k++) if (36 + k * 12 < h) g_rect(b.x - 5, b.y + 36 + k * 12, b.w + 10, 2, HX(0xFFFFAA)); }
+  if (S.t > 3400) { p_bubble(m.x + m.w / 2 + 2, m.y - 2, B_HEART); p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_ASK); }
+  say(400, 2400, "GRANDMA|KNITTED.");
+  say(2400, TL, "ONE SIZE|FITS ALL.");
+}
+
+// --- 30-44: what day is it? Flowers. From her own garden.
+static void st_anniversary(void) {
+  static const Key L[] = {{0, 30, KF_R, 0, 0}, {1400, 30, KF_R, 0, 0}, {2600, 60, 1, 0, 0}, {6000, 60, KF_R, 0, 0}};
+  Box b = TRACK(-1, L);
+  Box a = person(SPR_ADA_24, X(82), S.gy, true, 0);
+  if (S.t < 1400) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_BANG);
+  if (S.t > 1400) p_flowers(b.x + b.w - 4, b.y + 32);
+  if (S.t > 3400) p_bubble(a.x + a.w / 2 + 2, a.y - 2, B_TULIP);
+  say(400, 1400, "WHAT DAY|IS IT?");
+  say(1400, TL, "FLOWERS.|FROM HER|GARDEN.");
+}
+
+// ======================================================================== middle age (45-60): a fresh set
+// --- 45-60: the small print. Arms too short.
+static void st_small_print(void) {
+  Box b = person(-1, X(44), S.gy, false, 0);
+  int reach = a_m16(26, E(800, 2600));
+  int px = b.x + b.w + 2 + reach, py = b.y + 26;
+  g_rect(px - 7, py - 9, 14, 18, K); g_rect(px - 6, py - 8, 12, 16, C_WHITE);
+  for (int k = 0; k < 4; k++) g_rect(px - 4, py - 5 + k * 3, 8, 1, HX(0x555555));
+  g_line(b.x + b.w - 2, b.y + 26, px - 7, py, K);
+  if (S.t > 3000) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_GLASSES);
+  say(400, 2600, "THE SMALL|PRINT.");
+  say(2600, TL, "ARMS TOO|SHORT.");
+}
+
+// --- 45-58: the diet. Day one.
+static void st_diet(void) {
+  place(PL_HOME);
+  p_fridge(X(76), S.t > 2400);
+  static const Key L[] = {{0, 30, KF_R, 0, 0}, {1600, 30, KF_R, 0, 0}, {2400, 64, 1, 0, 0}, {6000, 64, KF_R, 0, 0}};
+  Box b = TRACK(-1, L);
+  if (S.t < 1600) { p_apple(b.x + b.w + 2, b.y + 30); p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART); }
+  if (S.t > 3200) { p_cake(b.x + b.w + 4, b.y + 30); p_word(X(40), S.top + 12, "JUST A BITE."); }
+  say(400, 1600, "THE DIET.");
+  say(1600, TL, "DAY ONE.|LUNCHTIME.");
+}
+
+// --- 45-64: still dancing in the kitchen.
+static void st_kitchen_dance(void) {
+  place(PL_HOME);
+  p_radio(X(16), S.gy - 40);
+  int sp = S.mate;
+  int sw = sn(900, 10);
+  Box b = person(-1, X(42) + sw, S.gy, false, a_hop((S.tr % 900) * 72, 3));
+  Box a = person(sp, X(58) + sw, S.gy, true, a_hop(((S.tr + 450) % 900) * 72, 3));
+  p_notes(X(16) + 8, S.gy - 52);
+  if (S.t > 2400) { p_bubble(a.x + a.w / 2 + 2, a.y - 2, B_HEART); p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_MUSIC); }
+  say(400, 2400, "THE KITCHEN.");
+  say(2400, TL, "STILL|DANCING.");
+}
+
+// --- 45-60: the new remote. Forty buttons.
+static void st_remote(void) {
+  place(PL_HOME);
+  g_rect(X(70) - 18, S.gy - 40, 36, 26, K); g_rect(X(70) - 16, S.gy - 38, 32, 22, (S.t / 400) & 1 ? HX(0x5555FF) : HX(0x55AAFF));
+  g_rect(X(70) - 3, S.gy - 14, 6, 14, K);
+  Box b = person(-1, X(30), S.gy, false, 0);
+  int rx = b.x + b.w + 2, ry = b.y + 26;
+  g_rect(rx - 3, ry - 8, 7, 16, K); for (int k = 0; k < 6; k++) g_px(rx - 1 + (k & 1) * 2, ry - 6 + (k / 2) * 3, HX(0xFF5555));
+  if (IN(2400, 4200)) p_word(X(70), S.top + 12, "NO SIGNAL");
+  if (S.t > 4200) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_SCREW);
+  say(400, 2400, "THE NEW|REMOTE.");
+  say(2400, TL, "FORTY|BUTTONS.");
+}
+
+// --- 45-60: jogging. Overtaken by a snail.
+static void st_jog_snail(void) {
+  int x = lerp(X(26), X(40), P(400, 5600));
+  Box b = person(-1, x, S.gy, false, a_hop((S.tr % 400) * 163, 3));
+  int sx = lerp(X(4), X(76), P(400, 5600));
+  g_disc(sx, S.gy - 8, 8, K); g_disc(sx, S.gy - 8, 7, HX(0xAA5500)); g_disc(sx, S.gy - 8, 3, HX(0xFFAA55));
+  g_rect(sx - 4, S.gy - 3, 18, 3, K); g_rect(sx + 12, S.gy - 12, 2, 9, K); g_rect(sx + 9, S.gy - 12, 2, 8, K);
+  if (S.t > 1200) g_px(b.x + 4, b.y + 6 + (S.tr / 150) % 6, HX(0x55AAFF));
+  if (S.t > 3600) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_TEAR);
+  say(400, 2400, "JOGGING.");
+  say(2400, TL, "OVERTAKEN|BY A SNAIL.");
+}
+
+// --- 45-54: Max and the old band. One more song.
+static void st_old_band(void) {
+  place(PL_GARAGE);
+  Box m = person(SPR_MAX, X(64), S.gy, true, 0);
+  Box b = person(-1, X(36), S.gy, false, 0);
+  p_guitar(b.x + b.w / 2 + 4, b.y + 30);
+  g_rect(m.x - 6, m.y + 26, 10, 10, K); g_rect(m.x - 5, m.y + 27, 8, 8, HX(0xFF5555));
+  if (S.t > 1200) p_notes(X(50), S.top + 24);
+  if (S.t > 3200) p_word(X(50), S.top + 12, "MY BACK!");
+  say(400, 2400, "THE OLD|BAND.");
+  say(2400, TL, "ONE MORE|SONG.");
+}
+
+// --- 45-49: Tom has headphones. Dinner's ready.
+static void st_headphones(void) {
+  place(PL_HOME);
+  Box t = person(SPR_TOM_TEEN, X(66), S.gy, true, a_hop((S.tr % 600) * 109, 3));
+  g_rect(t.x + 2, t.y - 1, t.w - 4, 3, K); g_rect(t.x, t.y + 4, 4, 7, K); g_rect(t.x + t.w - 4, t.y + 4, 4, 7, K);
+  Box b = person(-1, X(32), S.gy, false, 0);
+  if (IN(800, 2400)) p_word(X(32), S.top + 12, "DINNER!");
+  if (IN(2400, 4000)) p_word(X(32), S.top + 12, "DINNER!!!");
+  if (S.t > 1000) p_notes(t.x + t.w / 2, t.y - 10);
+  if (S.t > 4000) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_STORM);
+  say(400, 2400, "DINNER'S|READY.");
+  say(2400, TL, "HE CAN'T|HEAR YOU.");
+}
+
+// --- 49-60: Eva calls. Every Sunday.
+static void st_eva_calls(void) {
+  place(PL_HOME);
+  Box b = person(-1, X(44), S.gy, false, 0);
+  int ring = S.t < 1200 && (S.t % 400) < 200;
+  p_phone(X(14) + (S.t < 1200 ? sn(60, 2) : 0), S.gy - 50, S.t < 1200 ? 0 : b.x + 5, b.y + 18);
+  if (ring) p_word(X(30), S.top + 12, "RING!");
+  if (S.t > 1400) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART);
+  say(400, 2400, "EVA CALLS.");
+  say(2400, TL, "EVERY|SUNDAY.");
+}
+
+// --- 45-60: trimming the hedge. A bit more. A bit more.
+static void st_hedge(void) {
+  int hx = X(62), hh = S.t < 1600 ? 40 : 40 - a_m16(28, E(1600, 4400));
+  g_rect(hx - 26, S.gy - hh - 1, 52, hh + 1, K); g_rect(hx - 25, S.gy - hh, 50, hh, HX(0x00AA00));
+  for (int k = 0; k < 6; k++) g_px(hx - 20 + k * 8, S.gy - hh + 4 + (k & 1) * 6, HX(0x55FF55));
+  Box b = person(-1, X(30), S.gy, false, 0);
+  int sx = b.x + b.w + 4, sy = b.y + 26 + sn(200, 2);
+  g_line(sx, sy, sx + 10, sy - 4, K); g_line(sx, sy, sx + 10, sy + 2, K);
+  if (S.t > 1600 && S.t < 4400) for (int k = 0; k < 4; k++) { int u = ((S.tr + k * 250) % 1000) * 65; g_px(hx - 20 + k * 12, S.gy - hh - a_hop(u, 10), HX(0x00AA00)); }
+  if (S.t > 4400) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_BANG);
+  say(400, 2400, "THE HEDGE.");
+  say(2400, TL, "A BIT|MORE...|OOPS.");
+}
+
+// --- 48-62: the bird feeder. Squirrel.
+static void st_feeder(void) {
+  int fx = X(64), fy = S.gy - 50;
+  g_rect(fx - 2, fy, 4, 50, K); g_rect(fx - 1, fy, 2, 50, HX(0xAA5500));
+  g_rect(fx - 12, fy - 14, 24, 14, K); g_rect(fx - 11, fy - 13, 22, 12, HX(0xFFAA55));
+  for (int j = 0; j < 4; j++) g_rect(fx - 14 + j * 2, fy - 18 - j * 2, 28 - j * 4, 3, HX(0xFF5555));
+  Box b = person(-1, X(28), S.gy, false, 0);
+  if (S.t < 2400) { p_bird(fx - 4, fy - 22, (S.tr / 200) & 1); p_bird(fx + 8, fy - 20, (S.tr / 230) & 1); p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART); }
+  if (S.t > 2400) { int sq = fx + 6; g_disc(sq, fy - 6, 7, K); g_disc(sq, fy - 6, 6, HX(0xAA5500)); g_disc(sq - 8, fy - 12, 5, K); g_disc(sq - 8, fy - 12, 4, HX(0xAA5500)); g_px(sq - 10, fy - 13, K); g_disc(sq + 8, fy - 14, 6, K); g_disc(sq + 8, fy - 14, 5, HX(0xFF5500)); p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_STORM); }
+  say(400, 2400, "THE BIRD|FEEDER.");
+  say(2400, TL, "SQUIRREL.");
+}
+
+// --- 45-62: where are my keys? In your hand.
+static void st_keys_hand(void) {
+  place(PL_HOME);
+  Box b = person(-1, X(40) + sn(900, 24), S.gy, (S.tr / 900) & 1, 0);
+  int kx = b.x + b.w + 1, ky = b.y + 28;
+  g_disc(kx, ky, 3, K); g_disc(kx, ky, 2, HX(0xFFFF00)); g_rect(kx + 2, ky, 6, 2, HX(0xFFFF00));
+  Box a = person(S.mate, X(78), S.gy, true, 0);
+  if (S.t > 1000) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_ASK);
+  if (S.t > 3000) p_word(X(70), S.top + 12, "IN YOUR HAND.");
+  say(400, 2400, "WHERE ARE|MY KEYS?");
+  say(2400, TL, "...OH.");
+}
+
+// --- 50-62: Dad's old armchair. It fits him now.
+static void st_then_now(void) {
+  place(PL_HOME);
+  int cx = X(44);
+  g_rect(cx - 22, S.gy - 60, 44, 60, K); g_rect(cx - 21, S.gy - 59, 42, 58, HX(0x550000));
+  g_rect(cx - 26, S.gy - 30, 10, 30, K); g_rect(cx + 16, S.gy - 30, 10, 30, K);
+  g_rect(cx - 25, S.gy - 29, 8, 28, HX(0xAA0000)); g_rect(cx + 17, S.gy - 29, 8, 28, HX(0xAA0000));
+  int sit = S.t > 2000;
+  Box b = person(-1, sit ? cx : lerp(S.R + 30, cx, E(400, 2000)), sit ? S.gy - 22 : S.gy, false, 0);
+  g_rect(cx - 16, S.gy - 24, 32, 24, K); g_rect(cx - 15, S.gy - 23, 30, 22, HX(0xAA0000));
+  if (S.t > 3000) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART);
+  say(400, 2400, "DAD'S OLD|ARMCHAIR.");
+  say(2400, TL, "IT FITS|HIM NOW.");
+}
+
+// --- 50-60: a nap in the chair. Just five minutes.
+static void st_five_min(void) {
+  place(PL_HOME);
+  int q = P(400, 5600);
+  p_wallclock(X(78), S.top + 30, 3 + q * 3 / 65536, (q * 180 / 65536) % 60);
+  p_chair(X(40), false);
+  Box b = person(-1, X(40), S.gy - 22, false, 0);
+  if (S.t > 1400) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_SLEEP);
+  say(400, 2400, "JUST FIVE|MINUTES.");
+  say(2400, TL, "THREE|HOURS.");
+}
+
+// --- 62-71: a coin from behind the ear.
+static void st_magic_coin(void) {
+  Box b = person(-1, X(40), S.gy, false, 0);
+  Box k = person(S.kid, X(64), S.gy, true, S.t > 2800 ? a_hop((S.tr % 400) * 163, 5) : 0);
+  int u = E(1800, 2600), cx = lerp(k.x + 4, b.x + b.w + 2, u), cy = lerp(k.y + 16, k.y - 4, u);
+  if (S.t > 1800) { g_disc(cx, cy, 6, K); g_disc(cx, cy, 5, HX(0xFFAA00)); g_disc(cx - 1, cy - 1, 2, HX(0xFFFF55)); }
+  if (S.t > 2800) p_bubble(k.x + k.w / 2 + 2, k.y - 2, B_BANG);
+  say(400, 1800, "WHAT'S THAT|BEHIND YOUR|EAR?");
+  say(1800, TL, "MAGIC.");
+}
+
+// --- 61-75: old photos. Who's that? That's me.
+static void st_old_photos(void) {
+  place(PL_HOME);
+  Box b = person(-1, X(36), S.gy, false, 0);
+  Box k = person(S.kid != 255 ? S.kid : S.mate, X(62), S.gy, true, 0);
+  int px = b.x + b.w + 6, py = b.y + 22;
+  g_rect(px - 10, py - 8, 20, 16, K); g_rect(px - 9, py - 7, 18, 14, HX(0xFFFFAA));
+  g_disc(px, py - 1, 3, K); g_rect(px - 2, py + 2, 4, 5, HX(0x5555FF));
+  if (S.t > 1400) p_bubble(k.x + k.w / 2 + 2, k.y - 2, B_ASK);
+  if (S.t > 3400) p_word(X(36), S.top + 12, "THAT'S ME.");
+  say(400, 2400, "WHO'S|THAT?");
+  say(2400, TL, "GRANDPA,|AGE 8.");
+}
+
+// --- 62-71: how a watch works. Tick, tock.
+static void st_watch_lesson(void) {
+  Box b = person(-1, X(38), S.gy, false, 0);
+  Box k = person(S.kid, X(62), S.gy, true, 0);
+  int wx = (b.x + b.w + k.x) / 2, wy = b.y + 26;
+  g_disc(wx, wy, 10, K); g_disc(wx, wy, 9, HX(0xFFAA00)); g_disc(wx, wy, 7, HX(0xFFFFAA));
+  int h = (S.tr / 500) % 4; g_line(wx, wy, wx + (h == 1 ? 6 : h == 3 ? -6 : 0), wy + (h == 0 ? -6 : h == 2 ? 6 : 0), K);
+  if (S.t > 3400) p_bubble(k.x + k.w / 2 + 2, k.y - 2, B_WATCH);
+  say(400, 2400, "HOW A WATCH|WORKS.");
+  say(2400, TL, "TICK.|TOCK.");
+}
+
+// --- 61-78: the newspaper nap.
+static void st_paper_nap(void) {
+  place(PL_HOME);
+  p_chair(X(44), false);
+  Box b = person(-1, X(44), S.gy - 22, false, 0);
+  int drop = S.t > 2400 ? a_m16(10, E(2400, 3000)) : 0;
+  g_rect(b.x + 2, b.y + 8 + drop, 24, 18, K); g_rect(b.x + 3, b.y + 9 + drop, 22, 16, C_WHITE);
+  for (int k = 0; k < 4; k++) g_rect(b.x + 5, b.y + 12 + drop + k * 3, 18, 1, HX(0x555555));
+  if (S.t > 2400) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_SLEEP);
+  say(400, 2400, "THE MORNING|NEWS.");
+  say(2400, TL, "...ZZZ.");
+}
+
+// --- 68-79: Kit's new gadget. Upside down.
+static void st_gadget(void) {
+  Box k = person(S.kid, X(66), S.gy, true, 0);
+  Box b = person(-1, X(38), S.gy, false, 0);
+  int gx = b.x + b.w + 4, gy = b.y + 24;
+  g_rect(gx - 7, gy - 11, 14, 22, K); g_rect(gx - 6, gy - 10, 12, 18, S.t > 2400 ? HX(0x55AAFF) : HX(0x555555)); g_rect(gx - 2, S.t > 2400 ? gy + 8 : gy - 10, 4, 2, C_WHITE);
+  if (S.t > 1600 && S.t < 3200) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_ASK);
+  if (S.t > 2400) p_word(X(66), S.top + 12, "OTHER WAY UP.");
+  say(400, 2400, "KIT'S NEW|GADGET.");
+  say(2400, TL, "UPSIDE|DOWN.");
+}
+
+// --- 61-78: tea at four. Every day.
+static void st_tea_four(void) {
+  place(PL_HOME);
+  p_table(X(50), 30);
+  Box b = person(-1, X(30), S.gy, false, 0);
+  Box a = person(S.mate, X(70), S.gy, true, 0);
+  { int cx_ = X(42), cy_ = S.gy - 32; g_rect(cx_ - 5, cy_ - 7, 10, 7, K); g_rect(cx_ - 4, cy_ - 6, 8, 5, C_WHITE); g_rect(cx_ + 5, cy_ - 5, 2, 3, K); } { int cx_ = X(58), cy_ = S.gy - 32; g_rect(cx_ - 5, cy_ - 7, 10, 7, K); g_rect(cx_ - 4, cy_ - 6, 8, 5, C_WHITE); g_rect(cx_ + 5, cy_ - 5, 2, 3, K); }
+  if (S.t > 2400) { p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART); }
+  say(400, 2400, "TEA AT|FOUR.");
+  say(2400, TL, "EVERY DAY.|FORTY YEARS.");
+}
+
+// --- 68-79: fishing with Kit. A boot.
+static void st_fish_kit(void) {
+  place(PL_POND);
+  Box b = person(-1, X(26), S.gy, false, 0);
+  Box k = person(S.kid, X(46), S.gy, false, 0);
+  int ty = S.t < 2400 ? S.gy + 10 : lerp(S.gy + 10, S.gy - 40, E(2400, 3200));
+  p_rod(k.x + k.w, k.y + 20, X(72), ty);
+  if (S.t > 2400) { g_rect(X(72) - 5, ty, 10, 12, K); g_rect(X(72) - 5, ty + 8, 14, 5, K); }
+  if (S.t > 3400) { p_bubble(k.x + k.w / 2 + 2, k.y - 2, B_BANG); p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART); }
+  say(400, 2400, "FISHING|WITH KIT.");
+  say(2400, TL, "A BOOT!");
+}
+
+// --- 63-75: up the ladder. Careful!
+static void st_ladder_care(void) {
+  int dir = S.tree_x > S.W / 2 ? 1 : -1;
+  int lx = S.tree_x - dir * 22;
+  p_ladder(lx, S.tree_top + 30);
+  int up = a_m16(30, E(400, 2000));
+  Box b = person(-1, lx, S.gy - up, false, 0);
+  Box a = person(S.mate, S.tree_x - dir * 74, S.gy, dir > 0, 0);
+  if (S.t > 3400) p_apple(b.x + b.w + 2, b.y + 24);
+  if (S.t > 3400) p_bubble(a.x + a.w / 2 + 2, a.y - 2, B_STORM);
+  say(400, 2000, "THE LAST|APPLE.");
+  say(2000, TL, "CAREFUL!");
+}
+
+// --- 62-87: chess with the grandchild. Check.
+static void st_chess(void) {
+  int cx = X(50);
+  g_rect(cx - 2, S.gy - 30, 4, 30, K);
+  g_rect(cx - 18, S.gy - 36, 36, 8, K);
+  for (int i = 0; i < 8; i++) g_rect(cx - 16 + i * 4, S.gy - 35, 4, 3, (i & 1) ? C_WHITE : HX(0x555555));
+  for (int i = 0; i < 8; i++) g_rect(cx - 16 + i * 4, S.gy - 32, 4, 3, (i & 1) ? HX(0x555555) : C_WHITE);
+  g_rect(cx - 10, S.gy - 42, 3, 6, K); g_rect(cx + 6, S.gy - 42, 3, 6, C_WHITE);
+  Box b = person(-1, cx - 24, S.gy, false, 0);
+  Box m = person(S.kid, cx + 24, S.gy, true, 0);
+  if (S.t > 1400) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_ASK);
+  if (S.t > 3800) p_word(cx, S.top + 12, "CHECK.");
+  say(400, 2400, "CHESS.");
+  say(2400, TL, "STILL|THINKING.");
+}
+
+// --- 66-87: pardon? Louder please.
+static void st_pardon(void) {
+  Box b = person(-1, X(36), S.gy, false, 0);
+  Box k = person(S.kid != 255 ? S.kid : S.mate, X(64), S.gy, true, 0);
+  g_rect(b.x + b.w - 2, b.y + 6, 4, 6, K);
+  if (IN(600, 1800)) p_word(X(64), S.top + 12, "hello");
+  if (IN(1800, 3000)) p_word(X(64), S.top + 12, "HELLO");
+  if (S.t > 3000) p_word(X(64), S.top + 12, "HELLO!!!");
+  say(400, 2400, "PARDON?");
+  say(2400, TL, "LOUDER,|PLEASE.");
+}
+
+// --- 65-87: Ada's scarf. Very long.
+static void st_long_scarf(void) {
+  Box a = person(S.mate, X(70), S.gy, true, 0);
+  Box b = person(-1, X(38), S.gy, false, 0);
+  int len = a_m16(60, E(600, 3600));
+  g_rect(b.x + 4, b.y + 24, b.w - 8, 6, K); g_rect(b.x + 5, b.y + 25, b.w - 10, 4, HX(0xFF5555));
+  for (int y = b.y + 30; y < S.gy - 4; y += 6) { g_rect(b.x + 7, y, 7, 6, K); g_rect(b.x + 8, y, 5, 6, ((y - b.y) / 6) & 1 ? HX(0xFF5555) : HX(0xFFFFAA)); }
+  for (int s = 0; s < len; s += 6) { g_rect(b.x + 6 - s, S.gy - 6, 7, 6, K); g_rect(b.x + 7 - s, S.gy - 5, 5, 4, (s / 6) & 1 ? HX(0xFF5555) : HX(0xFFFFAA)); }
+  if (S.t > 3600) p_bubble(a.x + a.w / 2 + 2, a.y - 2, B_HEART);
+  say(400, 2400, "SHE KNITTED|A SCARF.");
+  say(2400, TL, "A LONG|ONE.");
+}
+
+// --- 62-87: the grandchild goes home. Still waving.
+static void st_wave(void) {
+  place(PL_STREET);
+  Box b = person(-1, X(26), S.gy, false, 0);
+  g_rect(b.x + b.w, b.y + 2 + ((S.tr / 300) & 1) * 4, 3, 9, K);
+  int x = lerp(X(50), S.R + 40, P(400, 3200));
+  if (S.t < 3200) person(S.kid, x, S.gy, false, 0);
+  if (S.t > 3600) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART);
+  say(400, 2400, "SEE YOU|SOON!");
+  say(2400, TL, "STILL|WAVING.");
+}
+
+// --- 65-75: retired. The shop sign still in the shed.
+static void st_old_sign(void) {
+  place(PL_GARAGE);
+  p_sign(X(60), S.gy - 40, "LEO'S");
+  Box b = person(-1, X(32), S.gy, false, 0);
+  if (S.t > 2000) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_WATCH);
+  if (S.t > 3600) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART);
+  say(400, 2400, "THE OLD|SHOP SIGN.");
+  say(2400, TL, "THIRTY|YEARS.");
+}
+
+// ======================================================================== old age (76-87): a fresh set
+// --- 76-87: a postcard from Nina. Wish you were here.
+static void st_postcard(void) {
+  place(PL_HOME);
+  Box b = person(-1, X(40), S.gy, false, 0);
+  int px = b.x + b.w + 8, py = b.y + 22;
+  g_rect(px - 12, py - 8, 24, 16, K); g_rect(px - 11, py - 7, 22, 14, HX(0x55AAFF));
+  g_rect(px - 11, py + 2, 22, 5, HX(0xFFFFAA)); g_disc(px + 6, py - 3, 2, HX(0xFFFF00));
+  if (S.t > 2400) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART);
+  say(400, 2400, "A POSTCARD|FROM NINA.");
+  say(2400, TL, "WISH YOU|WERE HERE.");
+}
+
+// --- 81-87: Vera reads to him. He sleeps.
+static void st_vera_reads(void) {
+  place(PL_HOME);
+  p_chair(X(34), false);
+  Box b = person(-1, X(34), S.gy - 22, false, 0);
+  Box v = person(SPR_VERA, X(66), S.gy, true, 0);
+  p_book(v.x - 4, v.y + 24);
+  if (S.t > 2400) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_SLEEP);
+  if (S.t > 3800) p_bubble(v.x + v.w / 2 + 2, v.y - 2, B_HEART);
+  say(400, 2400, "VERA READS|TO HIM.");
+  say(2400, TL, "CHAPTER ONE.|AGAIN.");
+}
+
+// --- 80-87: Kit brings cake. Grandpa's favourite.
+static void st_kit_cake(void) {
+  static const Key K1[] = {{0, 110, 1, 0, 0}, {2000, 66, 1, 0, 0}, {6000, 66, KF_L, 0, 0}};
+  Box k = TRACK(SPR_KIT, K1);
+  Box b = person(-1, X(32), S.gy, false, 0);
+  p_cake(k.x - 4, k.y + 30);
+  if (S.t > 2400) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART);
+  say(400, 2400, "KIT BRINGS|CAKE.");
+  say(2400, TL, "THE GOOD|KIND.");
+}
+
+// --- 78-87: the big-button phone. Wrong number.
+static void st_big_phone(void) {
+  place(PL_HOME);
+  Box b = person(-1, X(40), S.gy, false, 0);
+  int px = b.x + b.w + 8, py = b.y + 26;
+  g_rect(px - 9, py - 12, 18, 24, K); g_rect(px - 8, py - 11, 16, 22, HX(0xAAAAAA));
+  for (int k = 0; k < 6; k++) g_rect(px - 6 + (k % 2) * 7, py - 8 + (k / 2) * 6, 5, 4, C_WHITE);
+  if (S.t > 1800) p_word(X(60), S.top + 12, "PIZZA PALACE?");
+  say(400, 1800, "BIG BUTTONS.");
+  say(1800, TL, "WRONG|NUMBER.|ORDERS ONE.");
+}
+
+// --- 78-87: candles. Smoke alarm.
+static void st_smoke_alarm(void) {
+  place(PL_HOME);
+  p_table(X(50), 26);
+  p_cake(X(50), S.gy - 40);
+  for (int i = 0; i < 6; i++) { g_rect(X(50) - 10 + i * 4, S.gy - 52, 2, 6, K); if ((S.tr / 120 + i) & 1) g_px(X(50) - 10 + i * 4, S.gy - 54, HX(0xFFAA00)); }
+  Box b = person(-1, X(26), S.gy, false, 0);
+  int ax = X(50), ay = S.top + 8;
+  g_disc(ax, ay, 5, K); g_disc(ax, ay, 4, C_WHITE);
+  if (S.t > 2400 && (S.t % 400) < 200) { g_disc(ax, ay, 2, HX(0xFF0000)); p_word(X(72), S.top + 22, "BEEP!"); }
+  if (S.t > 3200) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_BANG);
+  say(400, 2400, "SO MANY|CANDLES.");
+  say(2400, TL, "SMOKE|ALARM.");
+}
+
+// --- 76-78: Ada makes tea. Same as always.
+static void st_ada_tea(void) {
+  place(PL_HOME);
+  p_chair(X(32), false);
+  Box b = person(-1, X(32), S.gy - 22, false, 0);
+  static const Key A[] = {{0, 84, 1, 0, 0}, {2000, 56, 1, 0, 0}, {6000, 56, KF_L, 0, 0}};
+  Box a = TRACK(SPR_ADA_76, A);
+  { int cx_ = a.x - 2, cy_ = a.y + 30; g_rect(cx_ - 5, cy_ - 7, 10, 7, K); g_rect(cx_ - 4, cy_ - 6, 8, 5, C_WHITE); g_rect(cx_ + 5, cy_ - 5, 2, 3, K); }
+  if (S.t > 2400) { p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART); }
+  say(400, 2400, "ADA MAKES|TEA.");
+  say(2400, TL, "TWO SUGARS.|ALWAYS.");
+}
+
+// --- 81-87: a walk with Vera. Slowly.
+static void st_vera_walk(void) {
+  place(PL_STREET);
+  int x = lerp(X(12), X(28), P(0, 6000));
+  Box b = person(-1, x, S.gy, false, 0);
+  Box v = person(SPR_VERA, x + 46, S.gy, false, 0);
+  p_cane(b.x + b.w + 2);
+  int sx = lerp(X(4), X(86), P(400, 5600));
+  g_disc(sx, S.gy - 8, 8, K); g_disc(sx, S.gy - 8, 7, HX(0xAA5500)); g_disc(sx, S.gy - 8, 3, HX(0xFFAA55));
+  g_rect(sx - 4, S.gy - 3, 18, 3, K); g_rect(sx + 12, S.gy - 12, 2, 9, K); g_rect(sx + 9, S.gy - 12, 2, 8, K);
+  if (S.t > 2400) p_bubble(v.x + v.w / 2 + 2, v.y - 2, B_HEART);
+  say(400, 2400, "A WALK|WITH VERA.");
+  say(2400, TL, "THE SNAIL|WINS AGAIN.");
+}
+
+// --- 76-87: still growing tomatoes. One tomato.
+static void st_tomato(void) {
+  int px = X(64);
+  g_rect(px - 1, S.gy - 40, 2, 40, HX(0xAA5500));
+  for (int k = 0; k < 3; k++) g_rect(px - 6 + (k & 1) * 6, S.gy - 34 + k * 9, 6, 4, HX(0x00AA00));
+  int r = S.t > 2400 ? 2 + a_m16(4, E(2400, 3400)) : 2;
+  g_disc(px + 5, S.gy - 22, r + 1, K); g_disc(px + 5, S.gy - 22, r, HX(0xFF0000));
+  Box b = person(-1, X(36), S.gy, false, 0);
+  if (S.t > 3600) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART);
+  say(400, 2400, "HIS TOMATO|PLANT.");
+  say(2400, TL, "ONE TOMATO.|VERY PROUD.");
+}
+
+// --- 76-87: big letters. Still too small.
+static void st_big_letters(void) {
+  place(PL_HOME);
+  Box b = person(-1, X(30), S.gy, false, 0);
+  int bx = b.x + b.w + 10, by = b.y + 20;
+  g_rect(bx - 12, by - 10, 24, 20, K); g_rect(bx - 11, by - 9, 22, 18, C_WHITE);
+  p_word(bx, by - 4, "A");
+  if (S.t > 2400) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_GLASSES);
+  say(400, 2400, "LARGE PRINT|EDITION.");
+  say(2400, TL, "ONE LETTER|A PAGE.");
+}
+
+// --- 79-87: the same story again. Kit listens anyway.
+static void st_story_again(void) {
+  Box b = person(-1, X(34), S.gy, false, 0);
+  Box k = person(SPR_KIT, X(66), S.gy, true, 0);
+  if (S.t > 800) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_WATCH);
+  if (S.t > 3600) p_bubble(k.x + k.w / 2 + 2, k.y - 2, B_HEART);
+  say(400, 2400, "DID I EVER|TELL YOU...");
+  say(2400, TL, "YES. TELL|IT AGAIN.");
+}
+
+// --- 76-87: the stairs. One at a time.
+static void st_stairs(void) {
+  place(PL_HOME);
+  int sx = X(40);
+  for (int k = 0; k < 5; k++) { g_rect(sx + k * 12, S.gy - 5 - k * 5, 60 - k * 12, 5 + k * 5, K); g_rect(sx + k * 12 + 1, S.gy - 4 - k * 5, 58 - k * 12, 3, HX(0xAA5500)); }
+  int st = a_min(4, P(400, 5600) * 5 / 65536);
+  Box b = person(-1, sx + 6 + st * 12, S.gy - 5 - st * 5, false, 0);
+  if (S.t < 2400) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_SCREW);
+  say(400, 2400, "THE STAIRS.");
+  say(2400, TL, "ONE AT|A TIME.");
+}
+
+// --- 80-87: the remote, again. Kit sets it up.
+static void st_kit_tv(void) {
+  place(PL_HOME);
+  g_rect(X(76) - 18, S.gy - 40, 36, 26, K); g_rect(X(76) - 16, S.gy - 38, 32, 22, S.t > 3000 ? HX(0x55AAFF) : HX(0x555555));
+  g_rect(X(76) - 3, S.gy - 14, 6, 14, K);
+  Box b = person(-1, X(24), S.gy, false, 0);
+  Box k = person(SPR_KIT, X(50), S.gy, true, 0);
+  if (S.t < 3000) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_SCREW);
+  if (S.t > 3000) p_bubble(b.x + b.w / 2 + 2, b.y - 2, B_HEART);
+  say(400, 2400, "IT DOESN'T|WORK.");
+  say(2400, TL, "IT WASN'T|PLUGGED IN.");
 }

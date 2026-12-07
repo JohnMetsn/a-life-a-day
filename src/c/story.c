@@ -888,16 +888,17 @@ static void vm_run(void) {
 
 // ---------------------------------------------------------------- choosing
 static int s_cur = -1;
-#define RECENT 12  // the last stories played: a small story waits until a dozen others have had their turn
-static int16_t s_recent[RECENT] = {-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1};
+#define RECENT 32  // the last stories played: like a shuffled deck, every story of the age plays before one repeats
+static int16_t s_recent[RECENT];
 static int s_rpos;
 // The ring lives in persistent storage: the system relaunches a watchface after every app and many notifications,
-// and a RAM-only ring forgot what was just shown. Key 4 = 12 story ids + the write position.
+// and a RAM-only ring forgot what was just shown. Key 4 = RECENT story ids + the write position.
 #define KEY_RECENT 4
 static bool s_recent_loaded;
 static void recent_load(void) {
   if (s_recent_loaded) return;
   s_recent_loaded = true;
+  for (int i = 0; i < RECENT; i++) s_recent[i] = -1;
   int16_t buf[RECENT + 1];
   if (persist_get_size(KEY_RECENT) == (int)sizeof(buf) && persist_read_data(KEY_RECENT, buf, sizeof(buf)) == (int)sizeof(buf)) {
     for (int i = 0; i < RECENT; i++) s_recent[i] = buf[i] < STORY_COUNT ? buf[i] : -1;
@@ -929,7 +930,7 @@ static int16_t s_order[STORY_COUNT];
 static bool s_ordered;
 int g_review_pos = -1, g_review_dir = 1;
 static void reel_order(void) {
-  int key[STORY_COUNT];
+  static int key[STORY_COUNT];
   for (int i = 0; i < STORY_COUNT; i++) { Story e; story_entry(i, &e); key[i] = (int)(e.ages & 255) * 256 + i; s_order[i] = (int16_t)i; }
   for (int i = 1; i < STORY_COUNT; i++) for (int j = i; j > 0 && key[s_order[j]] < key[s_order[j - 1]]; j--) { int16_t x = s_order[j]; s_order[j] = s_order[j - 1]; s_order[j - 1] = x; }
   s_ordered = true;
@@ -962,7 +963,8 @@ static void reel_next(void) {
 // Memory mode (3+ days after his last day): every glance replays a main event from his life, in that year.
 static int s_last_mem = -1;
 static int memory_pick(void) {
-  int ids[STORY_COUNT], n = 0;
+  static int16_t ids[STORY_COUNT];
+  int n = 0;
   for (int i = 0; i < STORY_COUNT; i++) {
     Story e; story_entry(i, &e);
     if (e.kind == 1 && (e.ages & 255) <= 86 && !(e.flags & 0x1F0) && i != s_last_mem) ids[n++] = i;
@@ -978,7 +980,8 @@ static int memory_pick(void) {
 
 void story_begin(bool first_today) {
   recent_load();
-  int main_id = -1, small[STORY_COUNT], ns = 0;
+  static int16_t small[STORY_COUNT];  // static: with ~260 stories these would crowd the app stack
+  int main_id = -1, ns = 0;
   int sel = g_w.after ? 87 + g_w.after : g_w.age;  // 88 the funeral, 89 the sapling
   for (int i = 0; i < STORY_COUNT && g_w.after < 3; i++) {
     Story e; story_entry(i, &e);
@@ -999,7 +1002,8 @@ void story_begin(bool first_today) {
   if (g_w.after >= 3) s_cur = memory_pick();
   else if (main_id >= 0 && (first_today || ns == 0 || main_again || g_w.age >= 87)) s_cur = main_id;  // the last day and after: always
   else if (ns > 0) {
-    int fresh[STORY_COUNT], nf = 0;
+    static int16_t fresh[STORY_COUNT];
+    int nf = 0;
     for (int i = 0; i < ns; i++) if (!recent(small[i])) fresh[nf++] = small[i];
     if (nf) s_cur = fresh[S.v % nf];
     else {  // every one played lately: the one seen longest ago, never a repeat of the last glance
