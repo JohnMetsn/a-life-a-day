@@ -5,7 +5,7 @@ Outputs: resources/data/stories.bin, src/c/story_ids.h, src/c/story_vm.h.
 
 Catalogue lines: STORY(name, age_min, age_max, kind, flags)
   kind: MAIN = the main event of its year(s), SMALL = a small story
-stories.bin = 'S',1,u16 count, count x {u32 ages (min | max << 8), u32 kind, u32 flags, u16 off, u16 len}, scripts...
+stories.bin = 'S',1,u16 count, count x {u32 ages (min | max << 8), u32 kind, u32 flags, u32 off, u16 len, u16 pad}, scripts...
 """
 import re, struct, sys, os
 
@@ -647,7 +647,7 @@ def main():
         for line in m.group(1).split('|'):
             n = len(line.replace('%d', '00'))
             if n > 13: raise SystemExit('line too long for Round 2 (%d > 13): "%s"' % (n, line))
-    hdr_size = 4 + 16 * len(cat)
+    hdr_size = 4 + 20 * len(cat)
     for name, amin, amax, kind, flags in cat:
         try:
             code = compile_fn(name, Parser(lex(fns[name])).block(), {})
@@ -662,7 +662,7 @@ def main():
         scripts += code
         report.append('%-14s %3s-%-3s %-5s %4d B' % (name, amin, amax, kind, len(code)))
     blob = bytearray(b'S\x01' + struct.pack('<H', len(cat)))
-    for e in entries: blob += struct.pack('<IIIHH', *e)
+    for e in entries: blob += struct.pack('<IIIIHH', *e, 0)
     blob += scripts
     open(os.path.join(ROOT, 'resources/data/stories.bin'), 'wb').write(blob)
     with open(os.path.join(ROOT, 'src/c/story_ids.h'), 'w') as f:

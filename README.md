@@ -27,8 +27,8 @@ day on your wrist is one year of his life.
 
 It's written in C. Each scene is a tiny script in `tools/story/stories.c`. `tools/story/stc.py` compiles it to
 bytecode (512 bytes max per scene), and a small VM on the watch (`src/c/story.c`) plays it back at about 12 fps. The
-sprites are 4-bit pixel art with their own 16-colour palettes, drawn at 2×. All 259 scenes and every sprite fit in
-about 95 KB of resources.
+sprites are 4-bit pixel art with their own 16-colour palettes, drawn at 2×. All 295 scenes and every sprite fit in
+about 105 KB of resources.
 
 - `src/c/main.c`: age, glances, the MAIN/SMALL story choice, Quick View.
 - `src/c/world.c`: sky by the real time of day, the garden, the tree and seasons, the clock and the caption box.

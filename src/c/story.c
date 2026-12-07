@@ -691,7 +691,7 @@ static void p_sparks(int x, int y) {  // a burst of sparks that changes every fr
 static void p_coin(int x, int y) { if (S.ph != PH_DRAW) return; g_rect(x - 3, y - 3, 6, 6, K); g_rect(x - 2, y - 2, 4, 4, HX(0xFFAA00)); g_px(x - 1, y - 1, C_WHITE); }
 
 // ---------------------------------------------------------------- catalogue and VM
-typedef struct { uint32_t ages, kind, flags; uint16_t off, len; } Story;
+typedef struct { uint32_t ages, kind, flags, off; uint16_t len; } Story;  // 20-byte catalogue entries (u16 pad)
 static void stories_read(int off, uint8_t *buf, int len) {
   ResHandle h = resource_get_handle(RESOURCE_ID_STORIES);
   int size = (int)resource_size(h);
@@ -702,10 +702,10 @@ static void stories_read(int off, uint8_t *buf, int len) {
 }
 static uint32_t rd32(const uint8_t *p) { return (uint32_t)p[0] | (uint32_t)p[1] << 8 | (uint32_t)p[2] << 16 | (uint32_t)p[3] << 24; }
 static void story_entry(int i, Story *e) {
-  uint8_t b[16];
-  stories_read(4 + 16 * i, b, 16);
+  uint8_t b[20];
+  stories_read(4 + 20 * i, b, 20);
   e->ages = rd32(b); e->kind = rd32(b + 4); e->flags = rd32(b + 8);
-  e->off = (uint16_t)(b[12] | b[13] << 8); e->len = (uint16_t)(b[14] | b[15] << 8);
+  e->off = rd32(b + 12); e->len = (uint16_t)(b[16] | b[17] << 8);
 }
 
 static uint8_t SB[512];
@@ -719,7 +719,7 @@ static bool script_load(int id) {
   story_entry(id, &e);
   SB_id = id;
   SB_len = a_min(e.len, (int)sizeof SB);
-  stories_read(e.off, SB, SB_len);
+  stories_read((int)e.off, SB, SB_len);
   return SB_len > 0;
 }
 static const char *vstr(int32_t h) {
