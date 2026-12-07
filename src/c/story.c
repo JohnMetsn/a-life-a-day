@@ -701,11 +701,30 @@ static void stories_read(int off, uint8_t *buf, int len) {
   resource_load_byte_range(h, (uint32_t)off, buf, (size_t)len);
 }
 static uint32_t rd32(const uint8_t *p) { return (uint32_t)p[0] | (uint32_t)p[1] << 8 | (uint32_t)p[2] << 16 | (uint32_t)p[3] << 24; }
+// The whole catalogue is read once into RAM (12 B a story): reading 295 entries one by one from flash on every
+// glance took seconds on the watch, so the story started only after the wrist was already down again.
+typedef struct { uint32_t off; uint16_t ages, flags, len; uint8_t kind, pad; } Cat;
+static Cat s_cat[STORY_COUNT];
+static bool s_cat_ok;
+static void cat_load(void) {
+  if (s_cat_ok) return;
+  s_cat_ok = true;
+  uint8_t b[20 * 16];
+  for (int i0 = 0; i0 < STORY_COUNT; i0 += 16) {
+    int n = STORY_COUNT - i0 < 16 ? STORY_COUNT - i0 : 16;
+    stories_read(4 + 20 * i0, b, 20 * n);
+    for (int k = 0; k < n; k++) {
+      const uint8_t *p = b + 20 * k;
+      Cat *c = &s_cat[i0 + k];
+      c->ages = (uint16_t)rd32(p); c->kind = (uint8_t)rd32(p + 4); c->flags = (uint16_t)rd32(p + 8);
+      c->off = rd32(p + 12); c->len = (uint16_t)(p[16] | p[17] << 8);
+    }
+  }
+}
 static void story_entry(int i, Story *e) {
-  uint8_t b[20];
-  stories_read(4 + 20 * i, b, 20);
-  e->ages = rd32(b); e->kind = rd32(b + 4); e->flags = rd32(b + 8);
-  e->off = rd32(b + 12); e->len = (uint16_t)(b[16] | b[17] << 8);
+  cat_load();
+  const Cat *c = &s_cat[i];
+  e->ages = c->ages; e->kind = c->kind; e->flags = c->flags; e->off = c->off; e->len = c->len;
 }
 
 static uint8_t SB[512];
@@ -1054,6 +1073,7 @@ static int memory_pick(void) {
 
 void story_begin(bool first_today) {
   recent_load();
+  cat_load();
   static int16_t small[STORY_COUNT];  // static: with ~260 stories these would crowd the app stack
   int main_id = -1, ns = 0;
   int sel = g_w.after ? 87 + g_w.after : g_w.age;  // 88 the funeral, 89 the sapling

@@ -135,7 +135,7 @@ static __attribute__((unused)) void tap(AccelAxisType axis, int32_t dir) { trigg
 
 // Raise-to-look, from Pejsek a Kocicka 1.1 (tuned on the owner's Time 2): the screen turns to face up, tilted
 // towards the face (y low), and holds still for 4 samples. Typing on a desk tilts the other way (y > +676 mg);
-// a watch lying still stays "facing" and is not re-armed. Thresholds in milli-g, 10 Hz in batches of 10.
+// a watch lying still stays "facing" and is not re-armed. Thresholds in milli-g, 10 Hz in batches of 5 (half a second at most before a look is seen).
 #define GLANCE_MAX_Y 600
 static int s_look_run, s_look_ysum;
 static bool s_look_armed = true;
@@ -169,7 +169,7 @@ static __attribute__((unused)) void update_accel(void) {
   bool want = !quiet_time_is_active();
   if (want == s_accel_on) return;
   s_accel_on = want;
-  if (want) { accel_data_service_subscribe(10, accel_handler); accel_service_set_sampling_rate(ACCEL_SAMPLING_10HZ); }
+  if (want) { accel_data_service_subscribe(5, accel_handler); accel_service_set_sampling_rate(ACCEL_SAMPLING_10HZ); }
   else accel_data_service_unsubscribe();
 }
 static void tick(struct tm *tm, TimeUnits changed) {
