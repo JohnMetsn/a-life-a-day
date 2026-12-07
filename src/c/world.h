@@ -53,6 +53,7 @@ int sapling_x(void);  // the carved heart, upto = pixels drawn (99 = all)
 // places.c: PL_ ids 1 workshop, 2 factory, 3 pub, 4 dance hall, 5 flat, 6 street, 7 home, 8 school, 9 pond,
 // 10 garage, 11 behind the dance hall
 void place_draw(int id, int32_t tr);
+void ov_decor(int x0, int y0, int x1, int y1);  // story.c: backdrop details labels avoid
 void place_bar(int x0, int x1);   // the pub bar, in front of whoever stands behind it
 void place_tram(int x);           // the tram, nose at x
 void place_desk(int x);           // a school desk, in front

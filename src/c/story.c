@@ -43,10 +43,43 @@ static NI bool blink(int32_t ms) { return ms > 0 && ((S.tr / ms) & 1); }
 static int rndn(int seed, int n) { return n > 0 ? (int)(hash32((uint32_t)(seed * 131 + S.v)) % (uint32_t)n) : 0; }
 static NI int X(int pct) { return S.L + (S.R - S.L) * pct / 100; }
 
+// ---------------------------------------------------------------- overlays
+// Word labels and speech bubbles are queued while a story draws and placed last, so they never sit on a face
+// (the heads drawn this frame are remembered), on each other, or under a prop drawn after them.
+typedef struct { int16_t x0, y0, x1, y1; } Rc;
+#define OV_HEADS 8
+#define OV_WORDS 4
+#define OV_BUBS 4
+static Rc s_heads[OV_HEADS]; static int s_nheads;
+static struct { int16_t x, y; char s[24]; } s_wq[OV_WORDS]; static int s_nw;
+static struct { int16_t x, y, icon; } s_bq[OV_BUBS]; static int s_nb;
+static Rc s_taken[OV_WORDS + OV_BUBS]; static int s_ntaken;
+#define OV_DECOR 12
+static Rc s_decor[OV_DECOR]; static int s_ndecor;
+void ov_decor(int x0, int y0, int x1, int y1) {  // backdrop details (windows, wall clocks) labels should rather not cover
+  if (s_ndecor < OV_DECOR) s_decor[s_ndecor++] = (Rc){x0, y0, x1, y1};
+}
+static int rc_over(Rc a, Rc b) {
+  int w = a_min(a.x1, b.x1) - a_max(a.x0, b.x0), h = a_min(a.y1, b.y1) - a_max(a.y0, b.y0);
+  return w > 0 && h > 0 ? w * h : 0;
+}
+static int ov_cost(Rc r, bool heads) {
+  int c = 0;
+  if (heads) for (int i = 0; i < s_nheads; i++) c += 3 * rc_over(r, s_heads[i]);
+  for (int i = 0; i < s_ndecor; i++) c += rc_over(r, s_decor[i]);
+  for (int i = 0; i < s_ntaken; i++) c += 12 * rc_over(r, s_taken[i]);
+  return c;
+}
+
 // ---------------------------------------------------------------- people and props
 static NI Box who(int spr, int x, int gy, bool flip, int lift) {
   if (spr < 0) spr = leo_sprite(g_w.age);
-  return person(spr, x, gy, flip, lift, S.ph == PH_DRAW);
+  Box b = person(spr, x, gy, flip, lift, S.ph == PH_DRAW);
+  if (S.ph == PH_DRAW && b.w > 0 && s_nheads < OV_HEADS) {
+    int hh = a_min(26, b.h * 3 / 8);
+    s_heads[s_nheads++] = (Rc){b.x + 4, b.y, b.x + b.w - 4, b.y + hh};
+  }
+  return b;
 }
 static Key KB[16];
 static int KB_n;
@@ -131,14 +164,30 @@ static uint8_t icon_col(char ch) {
   }
 }
 static void p_bubble(int x, int y, int icon) {
-  if (S.ph != PH_DRAW) return;
+  if (S.ph != PH_DRAW || s_nb >= OV_BUBS) return;
+  s_bq[s_nb].x = x; s_bq[s_nb].y = y; s_bq[s_nb].icon = icon; s_nb++;
+}
+static void bubble_draw(int x, int y, int icon) {
   int left = x > g_w.W - 50;  // near the right edge the bubble opens to the left
-  int bw = 26, bh = 22, bx = left ? x - bw + 4 : x - 4, by = y - bh - 8;
+  int bw = 26, bh = 22, bx0 = left ? x - bw + 4 : x - 4, by = y - bh - 8;
   if (by < g_w.top) by = g_w.top;
+  // slide sideways until it covers no face, label or other bubble; give up if a label is in the way everywhere
+  int m = g_w.rnd ? 30 : 2, best = 0, bc = 1 << 30;
+  for (int k = 0; k < 13 && bc; k++) {
+    int dx = (k + 1) / 2 * 10 * ((k & 1) == left ? -1 : 1) * (k ? 1 : 0);
+    int bx = bx0 + dx;
+    if (bx < m || bx + bw > g_w.W - m) continue;
+    int c = ov_cost((Rc){bx - 1, by - 1, bx + bw + 1, by + bh + 2}, true);
+    if (c < bc) { bc = c; best = dx; }
+  }
+  int bx = bx0 + best;
+  for (int i = 0; i < s_ntaken; i++) if (rc_over((Rc){bx - 1, by - 1, bx + bw + 1, by + bh + 2}, s_taken[i])) return;
+  if (s_ntaken < OV_WORDS + OV_BUBS) s_taken[s_ntaken++] = (Rc){bx - 1, by - 1, bx + bw + 1, by + bh + 8};
   g_rect(bx - 1, by, bw + 2, bh, K); g_rect(bx, by - 1, bw, bh + 2, K);
   g_rect(bx, by + 1, bw, bh - 2, C_WHITE); g_rect(bx + 1, by, bw - 2, bh, C_WHITE);
+  int tx0 = a_clamp(x, bx + 4, bx + bw - 6);
   for (int j = 0; j < 4; j++) {  // the tail, stepping down to the tip
-    int tx = left ? x - 2 - j : x + j - 2;
+    int tx = left ? tx0 - j : tx0 + j - 2;
     g_rect(tx - 1, by + bh + 2 * j - 1, 6, 3, K);
     g_rect(tx, by + bh + 2 * j - 1, 4, 2, C_WHITE);
   }
@@ -179,14 +228,37 @@ static void p_notes(int x, int y) {
 }
 // a sound word (TICK, CLINK!) at 2x, white with a shadow, centred on x
 static void p_word(int x, int y, const char *s) {  // on a black label so it reads over busy places
-  if (S.ph != PH_DRAW) return;
+  if (S.ph != PH_DRAW || s_nw >= OV_WORDS) return;
+  s_wq[s_nw].x = x; s_wq[s_nw].y = y;
+  strncpy(s_wq[s_nw].s, s, sizeof s_wq[0].s - 1); s_wq[s_nw].s[sizeof s_wq[0].s - 1] = 0;
+  s_nw++;
+}
+static void word_draw(int x, int y, const char *s) {
   int w = font_w(s, 2);
-  if (y - 3 < g_w.top + 2) y = g_w.top + 5;
+  if (y - 3 < g_w.top + 2) y = g_w.top + 3;
   int m = g_w.rnd ? 30 : 3;  // keep the label on screen
-  if (x - w / 2 - 3 < m) x = m + w / 2 + 3;
-  if (x + w / 2 + 3 > g_w.W - m) x = g_w.W - m - w / 2 - 3;
+  int best = x, besty = y, bc = 1 << 30;
+  for (int yi = 0; yi < 2 && bc; yi++) {  // slide sideways off faces and other labels; then try hugging the HUD
+    int yy = yi ? g_w.top + 3 : y;
+    if (yi && yy >= y) break;
+    for (int k = 0; k < 21 && bc; k++) {
+      int cx = x + (k + 1) / 2 * 8 * ((k & 1) ? -1 : 1) * (k ? 1 : 0);
+      if (cx - w / 2 - 3 < m) cx = m + w / 2 + 3;
+      if (cx + w / 2 + 3 > g_w.W - m) cx = g_w.W - m - w / 2 - 3;
+      int c = ov_cost((Rc){cx - w / 2 - 3, yy - 3, cx + w / 2 + 3, yy + 17}, true) + yi * 40;
+      if (c < bc) { bc = c; best = cx; besty = yy; }
+    }
+  }
+  x = best; y = besty;
+  if (s_ntaken < OV_WORDS + OV_BUBS) s_taken[s_ntaken++] = (Rc){x - w / 2 - 3, y - 3, x + w / 2 + 3, y + 17};
   g_rect(x - w / 2 - 3, y - 3, w + 6, 20, K);
   font_text(s, x - w / 2, y, 2, HX(0xFFFF00), 0);
+}
+static void overlays_flush(void) {  // labels first (they carry the joke), then the bubbles around them
+  s_ntaken = 0;
+  for (int i = 0; i < s_nw; i++) word_draw(s_wq[i].x, s_wq[i].y, s_wq[i].s);
+  for (int i = 0; i < s_nb; i++) bubble_draw(s_bq[i].x, s_bq[i].y, s_bq[i].icon);
+  s_nw = s_nb = s_nheads = s_ndecor = 0;
 }
 // the open ring box held at (x, y): red box, gold ring with a stone
 static void p_ringbox(int x, int y) {
@@ -276,6 +348,7 @@ static void p_bed(int x) { if (S.ph == PH_DRAW) place_bed(x); }
 static void p_sign(int x, int y, const char *s) {  // a shop sign board with 1x text, centred on x
   if (S.ph != PH_DRAW) return;
   int w = font_w(s, 1) + 10;
+  if (s_nheads < OV_HEADS) s_heads[s_nheads++] = (Rc){x - w / 2 - 1, y - 1, x + w / 2 + 1, y + 12};  // labels keep off the sign
   g_rect(x - w / 2 - 1, y - 1, w + 2, 13, K); g_rect(x - w / 2, y, w, 11, HX(0x005555));
   font_text(s, x - w / 2 + 5, y + 2, 1, HX(0xFFFF55), 0);
 }
@@ -553,6 +626,7 @@ static void p_grave(int x, const char *name) {
 // a wall clock face (radius 13, as the home clock) showing h:m, drawn over the real-time one
 static void p_wallclock(int x, int y, int h, int m) {
   if (S.ph != PH_DRAW) return;
+  ov_decor(x - 14, y - 14, x + 14, y + 14);
   g_disc(x, y, 14, K); g_disc(x, y, 13, HX(0x550000)); g_disc(x, y, 11, C_WHITE);
   int32_t ah = ((h % 12) * 60 + m) * 65536 / 720, am = m * 65536 / 60;
   for (int d = 0; d < 2; d++) {
@@ -1033,7 +1107,9 @@ void story_phase(int ph, int32_t t, int32_t tr) {
   S.L = m; S.R = g_w.W - m;
   if (!script_load(s_cur)) return;
   memset(R, 0, sizeof R);
+  s_nw = s_nb = s_nheads = s_ndecor = 0;
   vm_run();
+  if (ph == PH_DRAW) overlays_flush();
 }
 void story_end(void) {
   s_cur = -1; g_w.carving = false; g_w.planting = false; g_w.blown = false;

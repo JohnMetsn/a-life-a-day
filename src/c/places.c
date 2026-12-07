@@ -22,6 +22,7 @@ static void floor_boards(uint8_t base, uint8_t line) {
 }
 
 static void clock_face(int cx, int cy, int r, uint8_t rim) {
+  ov_decor(cx - r - 1, cy - r - 1, cx + r + 1, cy + r + 1);
   g_disc(cx, cy, r + 1, K);
   g_disc(cx, cy, r, rim);
   g_disc(cx, cy, r - 2, C_WHITE);
@@ -32,6 +33,7 @@ static void clock_face(int cx, int cy, int r, uint8_t rim) {
 }
 
 static void window_frame(int x, int y, int w, int h, uint8_t sky) {
+  ov_decor(x - 3, y - 3, x + w + 3, y + h + 3);
   g_rect(x - 3, y - 3, w + 6, h + 6, K);
   g_rect(x - 2, y - 2, w + 4, h + 4, C_WHITE);
   g_rect(x, y, w, h, sky);
