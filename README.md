@@ -13,7 +13,7 @@ day on your wrist is one year of his life.
   days the watch is off. The whole life takes about three months.
 - **A moment on every glance.** Raise your wrist and a short scene from his current year plays in pixel art under the
   time. The first look of the day shows the big event of that year. Every look after that shows a small everyday
-  moment, and it is rarely one you've just seen.
+  moment, and a scene only comes back once you've seen the others.
 - **His year runs through your day.** Two hours per month, midnight is January. The apple tree planted when he was
   born blossoms, carries apples, drops its leaves and wears snow, and it grows up with him.
 - **Always a watch.** A big clock, the date and Leo's age stay on screen, and the scene caption moves up when
@@ -27,8 +27,8 @@ day on your wrist is one year of his life.
 
 It's written in C. Each scene is a tiny script in `tools/story/stories.c`. `tools/story/stc.py` compiles it to
 bytecode (512 bytes max per scene), and a small VM on the watch (`src/c/story.c`) plays it back at about 12 fps. The
-sprites are 4-bit pixel art with their own 16-colour palettes, drawn at 2×. All 123 scenes and every sprite fit in
-about 67 KB of resources.
+sprites are 4-bit pixel art with their own 16-colour palettes, drawn at 2×. All 160 scenes and every sprite fit in
+about 72 KB of resources.
 
 - `src/c/main.c`: age, glances, the MAIN/SMALL story choice, Quick View.
 - `src/c/world.c`: sky by the real time of day, the garden, the tree and seasons, the clock and the caption box.
