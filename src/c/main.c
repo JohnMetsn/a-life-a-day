@@ -11,12 +11,15 @@
 #define GLANCE_MS 10000  // the whole glance: the story plays over MOTION_MS, then its last frame holds to be read
 #define MOTION_MS 7000   // the 6000 story units play a little slower than real time
 #define FRAME_MS 80
+#define HOLD_FRAME_MS 160  // the held last frame: only rain, snow and blinking still move
 
 static Window *s_win;
 static Layer *s_layer;
 static AppTimer *s_timer;
 static int32_t s_t0;      // ms when the current glance began
 static bool s_playing;
+static bool s_by_raise;   // this glance began with a wrist raise
+static bool s_first;      // it plays the main event of the day
 
 static int32_t now_ms(void) { time_t s; uint16_t ms; time_ms(&s, &ms); return (int32_t)((s % 100000) * 1000 + ms); }
 
@@ -97,7 +100,8 @@ static void frame(void *data) {
   s_timer = NULL;
   if (!s_playing) return;
 #if !defined(DEV_T) && !defined(DEV_CAPTURE)
-  if (now_ms() - s_t0 >= GLANCE_MS) {
+  int32_t el = now_ms() - s_t0;
+  if (el < -2000 || el >= GLANCE_MS) {  // far below 0: the clock was set back or now_ms() wrapped (small steps back are normal)
     s_playing = false; story_end(); layer_mark_dirty(s_layer);
 #ifdef DEV_AUTO
     app_timer_register(2000, auto_glance, NULL);
@@ -106,7 +110,17 @@ static void frame(void *data) {
   }
 #endif
   layer_mark_dirty(s_layer);
+#if !defined(DEV_T) && !defined(DEV_CAPTURE)
+  s_timer = app_timer_register(el < MOTION_MS ? FRAME_MS : HOLD_FRAME_MS, frame, NULL);
+#else
   s_timer = app_timer_register(FRAME_MS, frame, NULL);
+#endif
+}
+// The arm came down: nobody is looking, so stop drawing. A main event cut short plays again at the next look.
+static void stop_early(void) {
+  if (s_first && now_ms() - s_t0 < 5000) persist_delete(KEY_MAIN_DAY);
+  s_playing = false; story_end(); layer_mark_dirty(s_layer);
+  APP_LOG(APP_LOG_LEVEL_INFO, "arm lowered");
 }
 
 static void glance(void) {
@@ -119,7 +133,7 @@ static void glance(void) {
   story_begin(first);
   if (!story_on()) return;
   if (first) persist_write_int(KEY_MAIN_DAY, today);
-  s_playing = true; s_t0 = now_ms();
+  s_playing = true; s_t0 = now_ms(); s_by_raise = false; s_first = first;
   if (!s_timer) s_timer = app_timer_register(FRAME_MS, frame, NULL);
   APP_LOG(APP_LOG_LEVEL_INFO, "heap free %d used %d", (int)heap_bytes_free(), (int)heap_bytes_used());
 }
@@ -131,7 +145,6 @@ static void trigger(void) {
   s_last_trigger = now;
   glance();
 }
-static __attribute__((unused)) void tap(AccelAxisType axis, int32_t dir) { trigger(); }  // a wrist flick still works too
 
 // Raise-to-look, from Pejsek a Kocicka 1.1 (tuned on the owner's Time 2): the screen turns to face up, tilted
 // towards the face (y low), and holds still for 4 samples. Typing on a desk tilts the other way (y > +676 mg);
@@ -146,10 +159,16 @@ static bool asleep(void) {
   return false;
 #endif
 }
+// A wrist flick still works too, but turning over in bed doesn't count.
+static __attribute__((unused)) void tap(AccelAxisType axis, int32_t dir) { if (!quiet_time_is_active() && !asleep()) trigger(); }
+#define LOW_SAMPLES 8  // 0.8 s with the screen upright or turned away
 static void accel_handler(AccelData *d, uint32_t n) {
+  static int low;
   for (uint32_t i = 0; i < n; i++) {
     if (d[i].did_vibrate) continue;
     int x = d[i].x, z = d[i].z;
+    low = z > -250 ? low + 1 : 0;
+    if (low == LOW_SAMPLES && s_playing && s_by_raise) stop_early();
     static int px, pz;
     bool steady = (x - px) * (x - px) + (z - pz) * (z - pz) < 180 * 180;
     px = x; pz = z;
@@ -159,7 +178,7 @@ static void accel_handler(AccelData *d, uint32_t n) {
     if (s_look_run < 3) s_look_ysum = (s_look_run ? s_look_ysum : 0) + d[i].y;
     if (++s_look_run >= 4 && s_look_armed) {
       s_look_armed = false;
-      if (s_look_ysum / 3 < GLANCE_MAX_Y && !asleep()) trigger();
+      if (s_look_ysum / 3 < GLANCE_MAX_Y && !asleep()) { trigger(); s_by_raise = s_playing; }
     }
   }
 }

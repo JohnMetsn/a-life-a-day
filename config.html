@@ -27,6 +27,7 @@ h2{font-size:13px;letter-spacing:.06em;margin:28px 0 10px;color:var(--gold);font
 .danger{border-color:#5a2a3a}
 .btn{display:block;width:100%;font:inherit;font-weight:700;font-size:17px;padding:14px;border-radius:12px;border:0;cursor:pointer;background:var(--red);color:#fff;margin-top:12px}
 .btn.ghost{background:transparent;border:1px solid var(--line);color:var(--fg)}
+.tip{text-align:center;text-decoration:none}
 .btn[hidden]{display:none}
 .msg{margin-top:12px;font-size:15px;min-height:1.5em}
 .msg.ok{color:var(--gold)}
@@ -54,6 +55,13 @@ footer a{color:var(--muted)}
  <button class="btn" id="yes" type="button" hidden>Yes, start again from age 0</button>
  <button class="btn ghost" id="no" type="button" hidden>Keep the current life</button>
  <div class="msg" id="msg" role="status" aria-live="polite"></div>
+</div>
+
+<h2>SUPPORT</h2>
+<div class="card">
+ <p>A Life a Day is a free, open-source hobby project. If you enjoy it, you can buy me a coffee.</p>
+ <a class="btn ghost tip" id="coffee" href="https://ko-fi.com/U1O02AUNZB" rel="noopener">Buy me a coffee</a>
+  <a class="btn ghost tip" id="source" href="https://github.com/JohnMetsn/a-life-a-day" rel="noopener">Source code on GitHub</a>
 </div>
 
 <footer>A Life a Day by John Metsn · open source (MIT)</footer>
@@ -133,6 +141,8 @@ var SPR = {"LEO_0":{"rows":["..........kk........","......kkkkkkkk......","....k
 (function () {
   var $ = function (i) { return document.getElementById(i); };
   function confirmMode(on) { $('ask').hidden = on; $('yes').hidden = !on; $('no').hidden = !on; }
+  // Settings pages open no outside links by themselves; the Pebble app opens these in the browser after asking.
+  $('coffee').onclick=$('source').onclick=function(e){if(window.Pebble&&Pebble.openUrl){e.preventDefault();Pebble.openUrl(this.href).catch(function(){});}};
   $('ask').onclick = function () { $('msg').textContent = ''; $('msg').className = 'msg'; confirmMode(true); };
   $('no').onclick = function () { confirmMode(false); };
   $('yes').onclick = function () {
