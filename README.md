@@ -18,7 +18,9 @@ day on your wrist is one year of his life.
   born blossoms, carries apples, drops its leaves and wears snow, and it grows up with him.
 - **Always a watch.** A big clock, the date and Leo's age stay on screen, and the scene caption moves up when
   Timeline Quick View covers the bottom of the screen.
-- **Settings:** one button, "Start a new life", which makes today his birthday again.
+- **Light when you look.** Raise your wrist and the light comes on, if it is dark enough. Not in Quiet Time or while you
+  sleep.
+- **Settings:** turn that light off, or "Start a new life", which makes today his birthday again.
 
 > Spoiler warning: `tools/story/stories.c` is the whole script of his life, ending included. If you want to live it
 > with him, wear the face first and read the code later.

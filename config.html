@@ -24,6 +24,8 @@ h2{font-size:13px;letter-spacing:.06em;margin:28px 0 10px;color:var(--gold);font
 .seasons div{border-radius:10px;padding:10px 6px 8px;text-align:center;font-size:13px;line-height:1.3;color:#fff}
 .seasons canvas{display:block;margin:0 auto 6px;width:56px;height:56px;image-rendering:pixelated}
 .seasons small{display:block;color:rgba(255,255,255,.75);font-size:12px}
+.sw{display:flex;gap:16px;align-items:center;justify-content:space-between;color:var(--muted);font-size:15px}.sw b{display:block;color:var(--fg);font-size:16px;font-weight:650}
+.sw input{flex:none;width:26px;height:26px;accent-color:var(--gold)}
 .danger{border-color:#5a2a3a}
 .btn{display:block;width:100%;font:inherit;font-weight:700;font-size:17px;padding:14px;border-radius:12px;border:0;cursor:pointer;background:var(--red);color:#fff;margin-top:12px}
 .btn.ghost{background:transparent;border:1px solid var(--line);color:var(--fg)}
@@ -46,6 +48,12 @@ footer a{color:var(--muted)}
  <li><canvas id="i3" width="20" height="20"></canvas><div><b>His year runs through your day</b><span>Two hours per month, midnight is January. The apple tree shows the season.</span></div></li>
 </ul>
 <div class="seasons" id="seasons"></div>
+</div>
+
+<h2>LIGHT</h2>
+<div class="card">
+ <label class="sw"><span><b>Light up when you look</b>Raise your wrist and the light comes on, if it is dark enough. Not in Quiet Time or while you sleep. Uses a little more battery.</span><input type="checkbox" id="lamp" checked></label>
+ <div class="msg" id="lampmsg" role="status" aria-live="polite" hidden></div>
 </div>
 
 <h2>START A NEW LIFE</h2>
@@ -143,6 +151,12 @@ var SPR = {"LEO_0":{"rows":["..........kk........","......kkkkkkkk......","....k
   function confirmMode(on) { $('ask').hidden = on; $('yes').hidden = !on; $('no').hidden = !on; }
   // Settings pages open no outside links by themselves; the Pebble app opens these in the browser after asking.
   $('coffee').onclick=$('source').onclick=function(e){if(window.Pebble&&Pebble.openUrl){e.preventDefault();Pebble.openUrl(this.href).catch(function(){});}};
+  function lampMsg(t) { $('lampmsg').textContent = t; $('lampmsg').hidden = !t; }
+  $('lamp').onchange = function () {
+    var box = this, on = box.checked; lampMsg('');
+    Pebble.sendMessage('pkjs', { type: 'lamp', on: on }).then(function (r) { if (!r || !r.ok) { box.checked = !on; lampMsg((r && r.error) || 'Something went wrong.'); } });
+  };
+  if (window.Pebble) Pebble.addEventListener('ready', function () { Pebble.sendMessage('pkjs', { type: 'get' }).then(function (r) { $('lamp').checked = r.lamp !== false; }); });
   $('ask').onclick = function () { $('msg').textContent = ''; $('msg').className = 'msg'; confirmMode(true); };
   $('no').onclick = function () { confirmMode(false); };
   $('yes').onclick = function () {

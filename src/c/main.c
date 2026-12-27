@@ -4,9 +4,12 @@
 // main event. Development overrides (wscript env): LIFE_AGE=n fixes the age, LIFE_T=ms freezes a story frame.
 #include <pebble.h>
 #include "world.h"
+#define LOOK_BATCH 5
+#include "look_watch.h"
 
 #define KEY_BIRTH 1     // time_t of local midnight of the birth day
 #define KEY_MAIN_DAY 2  // day index whose main event already played
+#define KEY_NO_LAMP 4   // set: do not turn the light on at a look
 #define KEY_REVIEW 3    // review builds: the story index on screen, to resume where the review stopped
 #define GLANCE_MS 10000  // the whole glance: the story plays over MOTION_MS, then its last frame holds to be read
 #define MOTION_MS 7000   // the 6000 story units play a little slower than real time
@@ -55,8 +58,14 @@ static void update_world(void) {
   g_w.age = age < 0 ? 0 : age > 87 ? 87 : age;
 }
 
+static bool s_lamp = true;  // turn the light on at a look
 // Settings: "Start a new life" (config.html -> pkjs -> RESET) makes today his birthday again.
 static void inbox(DictionaryIterator *it, void *ctx) {
+  Tuple *lamp = dict_find(it, MESSAGE_KEY_S_LAMP);
+  if (lamp) {
+    if (lamp->value->int32) persist_delete(KEY_NO_LAMP); else persist_write_bool(KEY_NO_LAMP, true);
+    s_lamp = lamp->value->int32 != 0;
+  }
   if (!dict_find(it, MESSAGE_KEY_RESET)) return;
   persist_write_int(KEY_BIRTH, (int32_t)local_midnight(time(NULL)));
   persist_delete(KEY_MAIN_DAY);
@@ -146,12 +155,6 @@ static void trigger(void) {
   glance();
 }
 
-// Raise-to-look, from Pejsek a Kocicka 1.1 (tuned on the owner's Time 2): the screen turns to face up, tilted
-// towards the face (y low), and holds still for 4 samples. Typing on a desk tilts the other way (y > +676 mg);
-// a watch lying still stays "facing" and is not re-armed. Thresholds in milli-g, 10 Hz in batches of 5 (half a second at most before a look is seen).
-#define GLANCE_MAX_Y 600
-static int s_look_run, s_look_ysum;
-static bool s_look_armed = true;
 static bool asleep(void) {
 #if defined(PBL_HEALTH)
   return (health_service_peek_current_activities() & (HealthActivitySleep | HealthActivityRestfulSleep)) != 0;
@@ -161,26 +164,19 @@ static bool asleep(void) {
 }
 // A wrist flick still works too, but turning over in bed doesn't count.
 static __attribute__((unused)) void tap(AccelAxisType axis, int32_t dir) { if (!quiet_time_is_active() && !asleep()) trigger(); }
-#define LOW_SAMPLES 8  // 0.8 s with the screen upright or turned away
-static void accel_handler(AccelData *d, uint32_t n) {
-  static int low;
+// A wrist raised to look starts a scene, a lowered arm stops it, see look.h.
+static __attribute__((unused)) void accel_handler(AccelData *d, uint32_t n) {
   for (uint32_t i = 0; i < n; i++) {
     if (d[i].did_vibrate) continue;
-    int x = d[i].x, z = d[i].z;
-    low = z > -250 ? low + 1 : 0;
-    if (low == LOW_SAMPLES && s_playing && s_by_raise) stop_early();
-    static int px, pz;
-    bool steady = (x - px) * (x - px) + (z - pz) * (z - pz) < 180 * 180;
-    px = x; pz = z;
-    bool facing = z < -550 && x > -450 && x < 450;
-    if (!facing) { s_look_run = 0; s_look_armed = true; continue; }
-    if (!steady) { s_look_run = 0; continue; }
-    if (s_look_run < 3) s_look_ysum = (s_look_run ? s_look_ysum : 0) + d[i].y;
-    if (++s_look_run >= 4 && s_look_armed) {
-      s_look_armed = false;
-      if (s_look_ysum / 3 < GLANCE_MAX_Y && !asleep()) { trigger(); s_by_raise = s_playing; }
-    }
+    LookEvent e = look_feed(d[i].x, d[i].y, d[i].z);
+    if (e == LOOK_ENDED && s_playing && s_by_raise) stop_early();
+    if (e != LOOK_STARTED || asleep()) continue;
+    if (s_lamp) look_light();
+    bool was = s_playing;
+    trigger();
+    if (!was) s_by_raise = s_playing;
   }
+  look_pace();
 }
 // the accelerometer stream pauses in Quiet Time (battery while you sleep)
 static bool s_accel_on;
@@ -188,7 +184,7 @@ static __attribute__((unused)) void update_accel(void) {
   bool want = !quiet_time_is_active();
   if (want == s_accel_on) return;
   s_accel_on = want;
-  if (want) { accel_data_service_subscribe(5, accel_handler); accel_service_set_sampling_rate(ACCEL_SAMPLING_10HZ); }
+  if (want) look_subscribe(accel_handler);
   else accel_data_service_unsubscribe();
 }
 static void tick(struct tm *tm, TimeUnits changed) {
@@ -235,6 +231,7 @@ static void win_unload(Window *w) { layer_destroy(s_layer); }
 static void obstruction(AnimationProgress progress, void *ctx) { layer_mark_dirty(s_layer); }  // Quick View slides in or out
 
 int main(void) {
+  s_lamp = !persist_read_bool(KEY_NO_LAMP);
   s_win = window_create();
   window_set_window_handlers(s_win, (WindowHandlers){.load = win_load, .unload = win_unload});
 #ifdef DEV_REVIEW
