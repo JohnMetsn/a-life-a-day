@@ -27,6 +27,7 @@ typedef struct {
   int top;         // first y below the HUD
   int box_y, box_x, box_w;  // the text box
   int obst;                 // pixels hidden at the bottom by Timeline Quick View (0 = none)
+  bool peek;                // it is there: Leo stands in the garden, no stories
   int tree_x;      // trunk centre
   int tree_top;    // crown top
   bool blown;      // the ACHOO story: the blossom leaves the crown once he sneezes
@@ -39,7 +40,7 @@ typedef struct {
 extern World g_w;
 
 // world.c
-void world_layout(int W, int H, bool rnd);
+void world_layout(int W, int H, bool rnd, int free_h);  // free_h: rows not covered by Timeline Quick View
 void world_draw(void);                      // sky, ground, tree, bench
 void hud_draw(void);                        // clock, date, AGE badge
 void textbox(const char *s);                // bottom box, lines split at '|'

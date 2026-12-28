@@ -18,7 +18,7 @@ World g_w;
 #define C_CARVE HX(0xFFAA55)
 #define C_RED HX(0xFF0000)
 
-void world_layout(int W, int H, bool rnd) {
+void world_layout(int W, int H, bool rnd, int free_h) {
   g_w.W = W; g_w.H = H; g_w.rnd = rnd;
   if (rnd) {
     g_w.clock_sc = 5; g_w.clock_y = 30; g_w.date_y = 76;
@@ -28,6 +28,11 @@ void world_layout(int W, int H, bool rnd) {
     g_w.clock_sc = 6; g_w.clock_y = 8; g_w.date_y = 58;
     g_w.box_w = W - 8; g_w.box_x = 4; g_w.box_y = H - 44;
     g_w.gy = H - 48; g_w.tree_x = 150;
+  }
+  g_w.peek = H - free_h > 30;
+  if (g_w.peek) {  // Timeline Quick View: the garden comes up above the banner, on Round 2 the clock makes room for heads
+    g_w.gy = free_h - (rnd ? 13 : 16);
+    if (rnd) { g_w.clock_sc = 4; g_w.clock_y = 23; g_w.date_y = 57; }
   }
   g_w.top = g_w.date_y + 18;
 }

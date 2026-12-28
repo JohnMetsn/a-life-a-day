@@ -129,11 +129,12 @@ static void frame(void *data) {
 static void stop_early(void) {
   if (s_first && now_ms() - s_t0 < 5000) persist_delete(KEY_MAIN_DAY);
   s_playing = false; story_end(); layer_mark_dirty(s_layer);
-  APP_LOG(APP_LOG_LEVEL_INFO, "arm lowered");
+  APP_LOG(APP_LOG_LEVEL_INFO, "stopped early");
 }
 
 static void glance(void) {
   update_world();
+  if (g_w.peek) return;
   int today = day_index(time(NULL));
   bool first = !persist_exists(KEY_MAIN_DAY) || persist_read_int(KEY_MAIN_DAY) != today;
 #if defined(DEV_T) || defined(DEV_CAPTURE)
@@ -216,7 +217,7 @@ static void clicks(void *c) {
 static void win_load(Window *w) {
   Layer *root = window_get_root_layer(w);
   GRect b = layer_get_bounds(root);
-  world_layout(b.size.w, b.size.h, PBL_IF_ROUND_ELSE(true, false));
+  world_layout(b.size.w, b.size.h, PBL_IF_ROUND_ELSE(true, false), layer_get_unobstructed_bounds(root).size.h);
   s_layer = layer_create(b);
   layer_set_update_proc(s_layer, draw);
   layer_add_child(root, s_layer);
@@ -228,7 +229,13 @@ static void win_load(Window *w) {
   glance();  // play once on launch
 }
 static void win_unload(Window *w) { layer_destroy(s_layer); }
-static void obstruction(AnimationProgress progress, void *ctx) { layer_mark_dirty(s_layer); }  // Quick View slides in or out
+// Quick View slides in or out. The stories need the whole height, so a running one stops (a main event plays again later).
+static void obstruction_done(void *ctx) {
+  world_layout(g_w.W, g_w.H, g_w.rnd, layer_get_unobstructed_bounds(s_layer).size.h);
+  if (g_w.peek && s_playing) stop_early();
+  layer_mark_dirty(s_layer);
+}
+static void obstruction(AnimationProgress progress, void *ctx) { obstruction_done(ctx); }
 
 int main(void) {
   s_lamp = !persist_read_bool(KEY_NO_LAMP);
@@ -239,7 +246,7 @@ int main(void) {
 #endif
   window_stack_push(s_win, false);
   tick_timer_service_subscribe(MINUTE_UNIT, tick);
-  unobstructed_area_service_subscribe((UnobstructedAreaHandlers){.change = obstruction}, NULL);
+  unobstructed_area_service_subscribe((UnobstructedAreaHandlers){.change = obstruction, .did_change = obstruction_done}, NULL);
 #ifndef DEV_REVIEW
   accel_tap_service_subscribe(tap);
   update_accel();
